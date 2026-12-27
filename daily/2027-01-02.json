@@ -1,0 +1,1666 @@
+{
+  "schema": 1,
+  "date": "2027-01-02",
+  "format": "v3-r1",
+  "voiceStatus": "emel-sample-approved",
+  "main": [
+    {
+      "id": "D-2027-01-02-A01",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-02",
+        "uid": "2027-01-02-A01",
+        "section": "Ana",
+        "code": "08.06",
+        "topicName": "Parça-bütün ilişkisi ve yapboz",
+        "subName": "Bir şeklin içindeki kapalı boşlukları sayma.",
+        "level": "Kolay"
+      },
+      "title": "Kurabiye kalıplarındaki delikler",
+      "level": "Kolay",
+      "prompt": "Soldaki kurabiyede iki, sağdakinde bir delik var. Hangi kurabiyenin içinde tam iki delik bulunuyor?",
+      "img": "/daily/v3-r1/media/895d75d3bdce3939ec0700dc76f81e13821028f428fbd93637e03e2549621d3c.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/c7f17df60ccee13760849148fda52fd693170b4f77e34d730322cba40e62b964.svg",
+          "description": "Bir delikli üçgen"
+        },
+        {
+          "img": "/daily/v3-r1/media/b660c569e1cc8df0535f89c6a40cf4d1e31531ae9b6140f4d06eaf7c92a3bb49.svg",
+          "description": "İki delikli kare"
+        },
+        {
+          "img": "/daily/v3-r1/media/02cc7c4ca229e949029e57401bb9ffc6e0caa52ec6418288bace5f8af60eac0f.svg",
+          "description": "Üç delikli kurabiye"
+        },
+        {
+          "img": "/daily/v3-r1/media/a021abae2199355addc81dc6a1374b7b251265f64197515d67b4237a6c99da04.svg",
+          "description": "Deliksiz yuvarlak"
+        }
+      ],
+      "answer": 1,
+      "steps": [
+        "Kenar girintilerini ve küçük kahverengi süsleri delik olarak sayma.",
+        "Kare biçimli kurabiyede iki boşluk tamamen çevrili."
+      ],
+      "solution": "Kare biçimli kurabiyede iki boşluk tamamen çevrili.",
+      "feedback": [
+        "Yalnız bir delik var.",
+        "Kare biçimli kurabiyede iki boşluk tamamen çevrili.",
+        "Üç delik bulunuyor.",
+        "İçinde açık delik yok."
+      ],
+      "sceneDescription": "Ahşap tepside yuvarlak iki delikli ve kare tek delikli kurabiye.",
+      "hint": "Kenar girintilerini ve küçük kahverengi süsleri delik olarak sayma.",
+      "audioText": {
+        "prompt": "Soldaki kurabiyede iki, sağdakinde bir delik var. Hangi kurabiyenin içinde tam iki delik bulunuyor?",
+        "solution": "Kare biçimli kurabiyede iki boşluk tamamen çevrili.",
+        "feedback0": "Yalnız bir delik var.",
+        "feedback1": "Kare biçimli kurabiyede iki boşluk tamamen çevrili.",
+        "feedback2": "Üç delik bulunuyor.",
+        "feedback3": "İçinde açık delik yok."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/007a5c946d55ef728fe16a3bd1bc3bacca3f77ffddfcfbfe9eec115faed90f4d.mp3",
+        "solution": "/daily/v3-r1/media/6228aca41286c62b911818942500dcf64938dc607da5bb57cb3092d77c620c86.mp3",
+        "feedback0": "/daily/v3-r1/media/6535f65a65eeb243a9c993336816f8284426980e6e30060d4a8e2a88ea405e8d.mp3",
+        "feedback1": "/daily/v3-r1/media/6228aca41286c62b911818942500dcf64938dc607da5bb57cb3092d77c620c86.mp3",
+        "feedback2": "/daily/v3-r1/media/5e6967a7f437d74ddfef8171d323c586185a0d2ccb9779e9c096479c56dd7320.mp3",
+        "feedback3": "/daily/v3-r1/media/362913e2f666ff10e54b0192a7ecd6aa994481bccf478e9b8e6a6526b3a45e22.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-02-A02",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-02",
+        "uid": "2027-01-02-A02",
+        "section": "Ana",
+        "code": "09.06",
+        "topicName": "Onaylı soru kodu 09.06",
+        "subName": "Örtücü bir nesneye göre görülebilecek parçaları öngörme.",
+        "level": "Orta"
+      },
+      "title": "Kukla tiyatrosunda perde",
+      "level": "Orta",
+      "prompt": "Kuklalar aynı tabanda duruyor. Önlerine turuncu çizgiye kadar yükselen bir perde gelecek. Hangi iki kuklanın üstü perdenin üzerinde görünür?",
+      "img": "/daily/v3-r1/media/46e9a2af203a256d022b9198fccc25d913beda9027025d5e73b2b8ac7d8c4a4c.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/88210ed5bcadb41d9b966221f3876e737d6feca141ed002cdcf011ae39d610f1.svg",
+          "description": "Sarı ve mor"
+        },
+        {
+          "img": "/daily/v3-r1/media/6b8dee12779c8fb386828acbf295dd4a0b428e0f74222d122a1b7a8f6e38542b.svg",
+          "description": "Kırmızı ve yeşil"
+        },
+        {
+          "img": "/daily/v3-r1/media/195eede5a761c0fb2160a74fa4907aadc3fe878c2c2d0e2f47b10173983de621.svg",
+          "description": "Yeşil ve sarı"
+        },
+        {
+          "img": "/daily/v3-r1/media/628a5d988d31e8931eff8462d75b8117fbf35b720f0ad399fa0d1f5d536bfc70.svg",
+          "description": "Kırmızı ve sarı"
+        }
+      ],
+      "answer": 3,
+      "steps": [
+        "Çizginin üstüne çıkan kuklaları bul.",
+        "Kırmızı ve sarı kuklanın tepesi çizgiden daha yukarıda."
+      ],
+      "solution": "Kırmızı ve sarı kuklanın tepesi çizgiden daha yukarıda.",
+      "feedback": [
+        "Mor kuklanın tamamı perde arkasında kalır.",
+        "Yeşil kukla çizginin altında.",
+        "Yeşil çizginin altında, sarı üstünde.",
+        "Kırmızı ve sarı kuklanın tepesi çizgiden daha yukarıda."
+      ],
+      "sceneDescription": "Dört kukla: kırmızı ve sarı turuncu çizginin üzerinde; yeşil ve mor çizginin altında bitiyor.",
+      "hint": "Çizginin üstüne çıkan kuklaları bul.",
+      "audioText": {
+        "prompt": "Kuklalar aynı tabanda duruyor. Önlerine turuncu çizgiye kadar yükselen bir perde gelecek. Hangi iki kuklanın üstü perdenin üzerinde görünür?",
+        "solution": "Kırmızı ve sarı kuklanın tepesi çizgiden daha yukarıda.",
+        "feedback0": "Mor kuklanın tamamı perde arkasında kalır.",
+        "feedback1": "Yeşil kukla çizginin altında.",
+        "feedback2": "Yeşil çizginin altında, sarı üstünde.",
+        "feedback3": "Kırmızı ve sarı kuklanın tepesi çizgiden daha yukarıda."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/d75b8232392459b63c5766743337c8aa9444a52a6887be3921ef5391d5835138.mp3",
+        "solution": "/daily/v3-r1/media/27f48f48913ca22e270dd603cb6083bfc3713b4c247dc21be3d5c320fa12bdce.mp3",
+        "feedback0": "/daily/v3-r1/media/ccc296171d77b6ae499c790981ca9e053faf13d094885303ef819f88430ee536.mp3",
+        "feedback1": "/daily/v3-r1/media/ea7b8a2b1695deaaf561b562eb39611e76de1904e5595a75af9391f30635109c.mp3",
+        "feedback2": "/daily/v3-r1/media/3f5c14c775a7aad7bbd8e822eaae8c02a6b372314b9295f2644fdb80b933f26a.mp3",
+        "feedback3": "/daily/v3-r1/media/27f48f48913ca22e270dd603cb6083bfc3713b4c247dc21be3d5c320fa12bdce.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-02-A03",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-02",
+        "uid": "2027-01-02-A03",
+        "section": "Ana",
+        "code": "18.03",
+        "topicName": "Görsel sayma ve dikkat",
+        "subName": "Nesneler aktarılırken toplamın korunması ve yeni dağılımın hesaplanması.",
+        "level": "Orta"
+      },
+      "title": "Kardan adamların değişen düğmeleri",
+      "level": "Orta",
+      "prompt": "Soldaki ve sağdaki kardan adam birer düğmesini ortadakine veriyor. Yeni düğme sayıları hangi resimde doğru?",
+      "img": "/daily/v3-r1/media/b9d3a08bf1bda55256839e953d7811e3db331c78b92c4802a885d7cc72e8310e.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/69033b871a7463d8fc14853becaa52a1025166443c1c253d90971b9b6b8ab6e2.svg",
+          "description": "Üç, dört, iki"
+        },
+        {
+          "img": "/daily/v3-r1/media/42afd0e7ca8c2009b3aa050a199cfd8aa86da39b479ef7cc8ca5533dd4877dc5.svg",
+          "description": "Dört, üç, iki"
+        },
+        {
+          "img": "/daily/v3-r1/media/c1031b3270fad496f43aa4e1fe8520d3272e0a4079b2722b3f750266f6315f9a.svg",
+          "description": "Üç, üç, üç"
+        },
+        {
+          "img": "/daily/v3-r1/media/2e9a2ae0d4fa6380b46e6660c3bd1f927ce5717bbd6ba23e23256392edf557fc.svg",
+          "description": "Dört, dört, bir"
+        }
+      ],
+      "answer": 0,
+      "steps": [
+        "İki yandaki adamdan birer düğme eksilt, ortadakine ikisini ekle.",
+        "Dört eksi bir üç, iki artı iki dört, üç eksi bir iki."
+      ],
+      "solution": "Dört eksi bir üç, iki artı iki dört, üç eksi bir iki.",
+      "feedback": [
+        "Dört eksi bir üç, iki artı iki dört, üç eksi bir iki.",
+        "Soldaki de bir düğme vermeliydi.",
+        "Ortadakine iki düğme gelmeli; iki yandaki birer azalmalı.",
+        "Solda dört değişmemiş, sağda iki yerine bir düğme kalmış."
+      ],
+      "sceneDescription": "Soldan sağa dört, iki, üç düğme. İki ok ortadaki kardan adama yöneliyor.",
+      "hint": "İki yandaki adamdan birer düğme eksilt, ortadakine ikisini ekle.",
+      "audioText": {
+        "prompt": "Soldaki ve sağdaki kardan adam birer düğmesini ortadakine veriyor. Yeni düğme sayıları hangi resimde doğru?",
+        "solution": "Dört eksi bir üç, iki artı iki dört, üç eksi bir iki.",
+        "feedback0": "Dört eksi bir üç, iki artı iki dört, üç eksi bir iki.",
+        "feedback1": "Soldaki de bir düğme vermeliydi.",
+        "feedback2": "Ortadakine iki düğme gelmeli; iki yandaki birer azalmalı.",
+        "feedback3": "Solda dört değişmemiş, sağda iki yerine bir düğme kalmış."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/d7ac9d37353ed9bc256be2562d64e17ee35752d1c3e183454de02294f0958c7d.mp3",
+        "solution": "/daily/v3-r1/media/42e761f765e16a39a9853c95550bb453af550cbf0ea472a89198ead9633acd6b.mp3",
+        "feedback0": "/daily/v3-r1/media/42e761f765e16a39a9853c95550bb453af550cbf0ea472a89198ead9633acd6b.mp3",
+        "feedback1": "/daily/v3-r1/media/cfade976732196cf8958e78d0bfa03195603aba115795b527fe377356a4531d6.mp3",
+        "feedback2": "/daily/v3-r1/media/dcd6db8abc0186d40b18a1634a1f61595b9728a8a684cc7d6a4cacf0d6e46430.mp3",
+        "feedback3": "/daily/v3-r1/media/dbd9c4eb175664d6841d28afd8bba36bf367906e19de60fd6976bc4ad32121ca.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-02-A04",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-02",
+        "uid": "2027-01-02-A04",
+        "section": "Ana",
+        "code": "18.03",
+        "topicName": "Görsel sayma ve dikkat",
+        "subName": "Farklı toplamlar içinde iki sayının eşitliğini karşılaştırma.",
+        "level": "Kolay"
+      },
+      "title": "Dolu ve boş bölmeler",
+      "level": "Kolay",
+      "prompt": "Sarı bölmeler dolu, beyaz bölmeler boş. Hangi kapta dolu bölme sayısı boş bölme sayısına eşit?",
+      "img": "/daily/v3-r1/media/02f183a28f42f16ede327f3f967dd71a4d511f23094d8c375d23367cabe61746.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/8e0442141e4c326d88de6f982fc22046716b9da9ee9e743bf530b8feb43a19eb.svg",
+          "description": "Sekiz bölmeden üçü dolu"
+        },
+        {
+          "img": "/daily/v3-r1/media/db860ba91ad8ea7f823165cc0d23eff52ffdbabf7d5c2713328cb18480ccedc2.svg",
+          "description": "Altı bölmeden dördü dolu"
+        },
+        {
+          "img": "/daily/v3-r1/media/cc3dceab6ca5d83856038f9701c827756c32cbb461003206d7d3112467bb83d6.svg",
+          "description": "Sekiz bölmeden dördü dolu"
+        },
+        {
+          "img": "/daily/v3-r1/media/54c02b18bd65610e3ace979bc178f4da418c85598d4ebd335e960d3f30c3f2b3.svg",
+          "description": "On bölmeden dördü dolu"
+        }
+      ],
+      "answer": 2,
+      "steps": [
+        "Her kaptaki sarı ve beyaz bölmeleri ayrı ayrı say.",
+        "Dört dolu, dört boş bölme var."
+      ],
+      "solution": "Dört dolu, dört boş bölme var.",
+      "feedback": [
+        "Üç dolu, beş boş.",
+        "Dört dolu, iki boş.",
+        "Dört dolu, dört boş bölme var.",
+        "Dört dolu, altı boş."
+      ],
+      "sceneDescription": "Bir sarı ve bir beyaz bölmenin eşitliği; örnekte üç sarı ve üç beyaz bölme.",
+      "hint": "Her kaptaki sarı ve beyaz bölmeleri ayrı ayrı say.",
+      "audioText": {
+        "prompt": "Sarı bölmeler dolu, beyaz bölmeler boş. Hangi kapta dolu bölme sayısı boş bölme sayısına eşit?",
+        "solution": "Dört dolu, dört boş bölme var.",
+        "feedback0": "Üç dolu, beş boş.",
+        "feedback1": "Dört dolu, iki boş.",
+        "feedback2": "Dört dolu, dört boş bölme var.",
+        "feedback3": "Dört dolu, altı boş."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/fd81162067ec79ad0f97edf9d7279f2125862af82e382469283fc19fda7afdc3.mp3",
+        "solution": "/daily/v3-r1/media/0eb162c5e0042b804f1d5230342481c04b8c13920eacc9cf7ed30c6ebd51048f.mp3",
+        "feedback0": "/daily/v3-r1/media/8c4b9bc893eca1476c5c6b155d357cdaed6198f6263fa7123a8d3f1f00019ec5.mp3",
+        "feedback1": "/daily/v3-r1/media/5dd5646ba4085855ef88b4bd088152ca0d77f36337c271ed45819193b6166330.mp3",
+        "feedback2": "/daily/v3-r1/media/0eb162c5e0042b804f1d5230342481c04b8c13920eacc9cf7ed30c6ebd51048f.mp3",
+        "feedback3": "/daily/v3-r1/media/79f9a9aeddbce1d307688a5c613eea3d67a98822351644cf02cf8ce7f490e033.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-02-A05",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-02",
+        "uid": "2027-01-02-A05",
+        "section": "Ana",
+        "code": "04.06",
+        "topicName": "Matrisler",
+        "subName": "Ters işlem, iki adımlı planlama ve aynı öğenin iki kez değişmesinin etkisi.",
+        "level": "Zor"
+      },
+      "title": "İki komşu lambanın şifresi",
+      "level": "Zor",
+      "prompt": "Her hamlede yan yana iki lambanın durumunu tersine çeviriyoruz: sönük yanar, yanan söner. Beş lamba da başlangıçta sönük. Turuncu çizgi seçilen ikiliyi gösteriyor. Hedefe iki hamlede ulaşmak için hangi seçenekteki hamleleri yapmalıyız?",
+      "img": "/daily/v3-r1/media/63e921addd118ded5b62ad238f4298197587544832c0ccff72410b2bd9ef0924.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/a3a8ed54a0f598e64539f76b1807f2f3803480e5aae694740c3f9dc42668e508.svg",
+          "description": "Birinci-ikinci, sonra üçüncü-dördüncü"
+        },
+        {
+          "img": "/daily/v3-r1/media/7273e42a198ab1f1a5dfaa7e33d9494eabfffaa0e4cdd106665e676bb99274f7.svg",
+          "description": "Birinci-ikinci, sonra ikinci-üçüncü"
+        },
+        {
+          "img": "/daily/v3-r1/media/9dcce645149f33eb405c877b186884abd72c83caa92cc4ad743dd48929b2ab3b.svg",
+          "description": "İkinci-üçüncü, sonra üçüncü-dördüncü"
+        },
+        {
+          "img": "/daily/v3-r1/media/4bef858f7391996181daa646a23802748a50343b7bf2e1f2459b6416ef765055.svg",
+          "description": "Üçüncü-dördüncü, sonra dördüncü-beşinci"
+        }
+      ],
+      "answer": 1,
+      "steps": [
+        "İki hamlede de değişen lamba başlangıç durumuna döner.",
+        "Önce ilk iki lamba yanar. Sonra ikinci söner ve üçüncü yanar."
+      ],
+      "solution": "Önce ilk iki lamba yanar. Sonra ikinci söner ve üçüncü yanar.",
+      "feedback": [
+        "İlk dört lamba yanar.",
+        "Önce ilk iki lamba yanar. Sonra ikinci söner ve üçüncü yanar.",
+        "İkinci ve dördüncü yanar.",
+        "Üçüncü ve beşinci yanar."
+      ],
+      "sceneDescription": "Örnekte ikinci ve üçüncü lambaların durumu değişiyor. Hedefte yalnız birinci ve üçüncü lamba yanıyor.",
+      "hint": "İki hamlede de değişen lamba başlangıç durumuna döner.",
+      "audioText": {
+        "prompt": "Her hamlede yan yana iki lambanın durumunu tersine çeviriyoruz: sönük yanar, yanan söner. Beş lamba da başlangıçta sönük. Turuncu çizgi seçilen ikiliyi gösteriyor. Hedefe iki hamlede ulaşmak için hangi seçenekteki hamleleri yapmalıyız?",
+        "solution": "Önce ilk iki lamba yanar. Sonra ikinci söner ve üçüncü yanar.",
+        "feedback0": "İlk dört lamba yanar.",
+        "feedback1": "Önce ilk iki lamba yanar. Sonra ikinci söner ve üçüncü yanar.",
+        "feedback2": "İkinci ve dördüncü yanar.",
+        "feedback3": "Üçüncü ve beşinci yanar."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/307cded162f090f6552d75566ac2e95426f85605ba8c7fde7e8ce4353ff9a352.mp3",
+        "solution": "/daily/v3-r1/media/94d4a66035a4240199967614b31dd612aba9ccacad93f2b9ef680b506064ed6c.mp3",
+        "feedback0": "/daily/v3-r1/media/d33231d1fa43d786926f74501a784d985daf1177620be9922ca7313c9794f6b1.mp3",
+        "feedback1": "/daily/v3-r1/media/94d4a66035a4240199967614b31dd612aba9ccacad93f2b9ef680b506064ed6c.mp3",
+        "feedback2": "/daily/v3-r1/media/e73d21a35c2e66a671c82a5ca7283814cd18e860016bd0431c9ff488f542b78b.mp3",
+        "feedback3": "/daily/v3-r1/media/4b5788601a8d5b8f6761c585870aaa42dbe13b7dd267b59cf05b85c7caaacdab.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-02-A06",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-02",
+        "uid": "2027-01-02-A06",
+        "section": "Ana",
+        "code": "23.02",
+        "topicName": "Kodlama, labirent, planlama ve strateji",
+        "subName": "Bir ağda doğrudan komşuluk ile ortak komşuluğu ayırt etme.",
+        "level": "Orta"
+      },
+      "title": "Kar köyünün ortak komşusu",
+      "level": "Orta",
+      "prompt": "Yolla birbirine bağlanan kulübeler komşu. Hangi iki kulübe mavi kulübeye komşu, ama birbirine doğrudan bağlı değil?",
+      "img": "/daily/v3-r1/media/1b2a6f68f9f780cc0d1bca2f74c2a07d7ae73401da78592f7c5840efdd6adadb.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/becce84b9132acbb2fd4291484dcbaca85b8c5d9da6002c76b571194d92061dc.svg",
+          "description": "Kırmızı ve yeşil"
+        },
+        {
+          "img": "/daily/v3-r1/media/0b623ee63748b6f3d514185712fd7140744a99c1ca97121848ad2c422f17fa33.svg",
+          "description": "Kırmızı ve mor"
+        },
+        {
+          "img": "/daily/v3-r1/media/d9ef81be1830bfee0f74887a94cd82cace20bb11dafc69f87e6931e8d3b23c59.svg",
+          "description": "Mor ve sarı"
+        },
+        {
+          "img": "/daily/v3-r1/media/ad4b8a473059dc479bba36cdea2b97bab84966840127fbfce5b357a4f5d20c2f.svg",
+          "description": "Mavi ve sarı"
+        }
+      ],
+      "answer": 0,
+      "steps": [
+        "Mavi kulübeden çıkan iki yolu takip et.",
+        "Maviden kırmızıya ve yeşile yol var. Kırmızı ile yeşil arasında doğrudan yol yok."
+      ],
+      "solution": "Maviden kırmızıya ve yeşile yol var. Kırmızı ile yeşil arasında doğrudan yol yok.",
+      "feedback": [
+        "Maviden kırmızıya ve yeşile yol var. Kırmızı ile yeşil arasında doğrudan yol yok.",
+        "Mor mavinin doğrudan komşusu değil.",
+        "İkisi arasında yol var, ikisi de maviye bağlı değil.",
+        "Mavinin kendisi komşu olarak sayılmaz; sarı da maviye bağlı değil."
+      ],
+      "sceneDescription": "Yollar kırmızı-mavi, mavi-yeşil, kırmızı-mor, yeşil-sarı ve mor-sarı arasında.",
+      "hint": "Mavi kulübeden çıkan iki yolu takip et.",
+      "audioText": {
+        "prompt": "Yolla birbirine bağlanan kulübeler komşu. Hangi iki kulübe mavi kulübeye komşu, ama birbirine doğrudan bağlı değil?",
+        "solution": "Maviden kırmızıya ve yeşile yol var. Kırmızı ile yeşil arasında doğrudan yol yok.",
+        "feedback0": "Maviden kırmızıya ve yeşile yol var. Kırmızı ile yeşil arasında doğrudan yol yok.",
+        "feedback1": "Mor mavinin doğrudan komşusu değil.",
+        "feedback2": "İkisi arasında yol var, ikisi de maviye bağlı değil.",
+        "feedback3": "Mavinin kendisi komşu olarak sayılmaz; sarı da maviye bağlı değil."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/9c23e9cd1bae697fd71a5bad833b1500d7e770285ee5bbab05095224f4a2ef35.mp3",
+        "solution": "/daily/v3-r1/media/f41150b58bf96b325759f066c00d003926b61dfc5c590a8042383e5127af36a0.mp3",
+        "feedback0": "/daily/v3-r1/media/f41150b58bf96b325759f066c00d003926b61dfc5c590a8042383e5127af36a0.mp3",
+        "feedback1": "/daily/v3-r1/media/2a2dbc32175923ff647b528b4d65e44a88af2a2be31d3e08db274d1f15a92efa.mp3",
+        "feedback2": "/daily/v3-r1/media/2f2631cbcb498386c6fa779708a24c2c89f3a6433e2602384a30643a533ed93f.mp3",
+        "feedback3": "/daily/v3-r1/media/2e0cb2d51831f1dc866e06e011aa8a1ae250409c9b1fc90e56a1a4449dde5646.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-02-A07",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-02",
+        "uid": "2027-01-02-A07",
+        "section": "Ana",
+        "code": "05.05",
+        "topicName": "Onaylı soru kodu 05.14",
+        "subName": "İki aralığın ortak öğesini belirleme.",
+        "level": "Orta"
+      },
+      "title": "İki fenerin ortak aydınlattığı kare",
+      "level": "Orta",
+      "prompt": "Sarı ve mavi fenerin hangi taşları aydınlattığı üstteki renkli şeritlerde gösteriliyor. Hangi taş iki fenerin de ışığını alır?",
+      "img": "/daily/v3-r1/media/79994992637b0a686cfba00c78a3be7967d43aae70732018724628b9b129a63f.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/75350bf3a63884f77c13cbc81e0c1602015ba6cc2175a25a3adfed307ddb1205.svg",
+          "description": "Beşinci taş"
+        },
+        {
+          "img": "/daily/v3-r1/media/84f51b5c2cc7ddf468b6e0a29e83feeb07616e00740d0c8a7751e247534f9410.svg",
+          "description": "Üçüncü taş"
+        },
+        {
+          "img": "/daily/v3-r1/media/46869032657beb8a668b26ab745bd563547507bb624295292663283da6198b70.svg",
+          "description": "Dördüncü taş"
+        },
+        {
+          "img": "/daily/v3-r1/media/4027780bf7ab000f42ea59cff5343d0546ef6ce7721d568fddd2810fa40a5d36.svg",
+          "description": "Altıncı taş"
+        }
+      ],
+      "answer": 2,
+      "steps": [
+        "İki sayı grubunda da bulunan numarayı bul.",
+        "Dört iki fenerin de aydınlattığı tek taş."
+      ],
+      "solution": "Dört iki fenerin de aydınlattığı tek taş.",
+      "feedback": [
+        "Beş yalnız mavi fenerin ışığında.",
+        "Üç yalnız sarı fenerin ışığında.",
+        "Dört iki fenerin de aydınlattığı tek taş.",
+        "Altı yalnız mavi fenerin ışığında."
+      ],
+      "sceneDescription": "Yedi taş üzerinde sarı ışık 1-4; mavi ışık 4-6.",
+      "hint": "İki sayı grubunda da bulunan numarayı bul.",
+      "audioText": {
+        "prompt": "Sarı ve mavi fenerin hangi taşları aydınlattığı üstteki renkli şeritlerde gösteriliyor. Hangi taş iki fenerin de ışığını alır?",
+        "solution": "Dört iki fenerin de aydınlattığı tek taş.",
+        "feedback0": "Beş yalnız mavi fenerin ışığında.",
+        "feedback1": "Üç yalnız sarı fenerin ışığında.",
+        "feedback2": "Dört iki fenerin de aydınlattığı tek taş.",
+        "feedback3": "Altı yalnız mavi fenerin ışığında."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/2a8fc8f762dd38a8b2ffb9f2bc7ece88c3d10d582f70bc8f1903d849db1dbefb.mp3",
+        "solution": "/daily/v3-r1/media/581fb48151ad92bd774380058b6c491470a7f3627bd1ab0643e02f071eeaae0a.mp3",
+        "feedback0": "/daily/v3-r1/media/2bd9d44a91844c948eb6fadf630a909028bd77b19ba90262a818a8927ac8d9fc.mp3",
+        "feedback1": "/daily/v3-r1/media/03585b859c9f3d7edc3cf686d732d531b893071aa90d00d163888b827fcd8b06.mp3",
+        "feedback2": "/daily/v3-r1/media/581fb48151ad92bd774380058b6c491470a7f3627bd1ab0643e02f071eeaae0a.mp3",
+        "feedback3": "/daily/v3-r1/media/17fb2131da28db61cdb42ba1c2cfcabd6e7a61df465e0f09f184fc0357dc52de.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-02-A08",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-02",
+        "uid": "2027-01-02-A08",
+        "section": "Ana",
+        "code": "05.05",
+        "topicName": "Onaylı soru kodu 05.14",
+        "subName": "Sayısal eşitliği konumsal simetriden ayırma.",
+        "level": "Orta"
+      },
+      "title": "Kelebeklerin farklı benekleri",
+      "level": "Orta",
+      "prompt": "İki kanatta da aynı sayıda benek olsun, ama beneklerin yerleri ayna gibi aynı olmasın. Hangi kelebek iki koşula da uyuyor?",
+      "img": "/daily/v3-r1/media/5ac01be44c156649d684fb388d0743cfd7f3845b70f6736167c5b6ecb183d67f.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/710008a8cd3f3b9217752a85c969b0e64371575832dd92d63468530a52837a32.svg",
+          "description": "Bir benek ve iki benek"
+        },
+        {
+          "img": "/daily/v3-r1/media/53df589e0e74fec949d7a61dfeda3f829e776b28ca4142936501e3eb9234fc28.svg",
+          "description": "İkişer benek, karşılıklı aynı yerlerde"
+        },
+        {
+          "img": "/daily/v3-r1/media/069c2844b3ec6cb889cf91ab9a288ce35f976e865d7c6045cf30567de7c6b374.svg",
+          "description": "Üç benek ve iki benek"
+        },
+        {
+          "img": "/daily/v3-r1/media/dc397c6789fd0c54feba24d18b55bbda24d6ba57bae699ff0ece00f1f6dff692.svg",
+          "description": "İkişer benek, farklı yerlerde"
+        }
+      ],
+      "answer": 3,
+      "steps": [
+        "Önce benekleri say. Sonra karşılıklı yerlerini karşılaştır.",
+        "İki kanatta ikişer benek var; konumları birbirinden farklı."
+      ],
+      "solution": "İki kanatta ikişer benek var; konumları birbirinden farklı.",
+      "feedback": [
+        "Bir kanatta bir, ötekinde iki benek.",
+        "Sayılar aynı fakat benekler ayna görüntüsü.",
+        "Benek sayıları farklı.",
+        "İki kanatta ikişer benek var; konumları birbirinden farklı."
+      ],
+      "sceneDescription": "Bir kelebekte iki kanadın ikişer beneği birbirine karşılık geliyor. Ötekinde benek sayıları farklı.",
+      "hint": "Önce benekleri say. Sonra karşılıklı yerlerini karşılaştır.",
+      "audioText": {
+        "prompt": "İki kanatta da aynı sayıda benek olsun, ama beneklerin yerleri ayna gibi aynı olmasın. Hangi kelebek iki koşula da uyuyor?",
+        "solution": "İki kanatta ikişer benek var; konumları birbirinden farklı.",
+        "feedback0": "Bir kanatta bir, ötekinde iki benek.",
+        "feedback1": "Sayılar aynı fakat benekler ayna görüntüsü.",
+        "feedback2": "Benek sayıları farklı.",
+        "feedback3": "İki kanatta ikişer benek var; konumları birbirinden farklı."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/2ef5cbd62da0e9379f0f6736834af4d0026fbb670fc51c2a04ccbcaaabb91d6c.mp3",
+        "solution": "/daily/v3-r1/media/d071e1457888c0cb658895061e571f4e7b4ad6c2ddcd90af8328c5ef88310f59.mp3",
+        "feedback0": "/daily/v3-r1/media/3d9c3688278a1a9c833470988bdfe4c227b6846a2f70b508fbd3861dd31720ca.mp3",
+        "feedback1": "/daily/v3-r1/media/754cba6c5f78c35e0633943c67737e829eb38106ab9f69e7384161d8b0a2c6d8.mp3",
+        "feedback2": "/daily/v3-r1/media/e5e4f46760066a626f414cbe6a7f2a4953d48b24ddebcfe88a6214fc009e6d43.mp3",
+        "feedback3": "/daily/v3-r1/media/d071e1457888c0cb658895061e571f4e7b4ad6c2ddcd90af8328c5ef88310f59.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-02-A09",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-02",
+        "uid": "2027-01-02-A09",
+        "section": "Ana",
+        "code": "21.02",
+        "topicName": "Görsel ve işitsel hafıza",
+        "subName": "Görsel hafızada tekrar eden ve tekil simgeleri ayırt etme.",
+        "level": "Orta"
+      },
+      "title": "Kış kampındaki bayrak hatırası",
+      "level": "Orta",
+      "prompt": "Hangi işaret tam bir bayrakta vardı?",
+      "img": "/daily/v3-r1/media/8dcc3b430597cb41e6d2b57d81de3fd4dc500a0dc1cab6470810ed8f59058f66.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/0a7bb61ca24faf77e73706d05c67716e27e620f5f9bff3fd9299521e4e4e6600.svg",
+          "description": "Üçgen"
+        },
+        {
+          "img": "/daily/v3-r1/media/46b69f794d61aed3d4904d95471931742ac63085bb93a3ad4b083c4143174384.svg",
+          "description": "Daire"
+        },
+        {
+          "img": "/daily/v3-r1/media/41577a6a6daba93bbfe305946a337fac016050af2f9f478232469d433c719b8c.svg",
+          "description": "Yıldız"
+        },
+        {
+          "img": "/daily/v3-r1/media/de18633c4c35ca0fc4db17d64664c45c52ad090e3c69b931d841337700af9082.svg",
+          "description": "Baklava"
+        }
+      ],
+      "answer": 0,
+      "steps": [
+        "Bayrakların hangisinde eşi olmayan bir işaret vardı?",
+        "Üçgen yalnız bir çadırın bayrağında var."
+      ],
+      "solution": "Üçgen yalnız bir çadırın bayrağında var.",
+      "feedback": [
+        "Üçgen yalnız bir çadırın bayrağında var.",
+        "Daire iki bayrakta bulunuyor.",
+        "Yıldız iki bayrakta bulunuyor.",
+        "Baklava hiçbir bayrakta yok."
+      ],
+      "sceneDescription": "Üst sırada daire, yıldız, üçgen; alt sırada daire, yıldız.",
+      "hint": "Bayrakların hangisinde eşi olmayan bir işaret vardı?",
+      "memory": {
+        "seconds": 8,
+        "hiddenImg": "/daily/v3-r1/media/7fb53e2691165644924ca9fe314fe5386e4e7d7895c325ebe81fd70088a4e33e.svg",
+        "studyPrompt": "Beş çadırın bayraklarına dikkatle bak. Hangi işaretin kaç bayrakta bulunduğunu aklında tut.",
+        "studyAudio": "/daily/v3-r1/media/6d15fe01f6b7af04104de311f1699f2dbe8b7d6ba8e1980e39098d57a3ccdbed.mp3"
+      },
+      "audioText": {
+        "prompt": "Hangi işaret tam bir bayrakta vardı?",
+        "solution": "Üçgen yalnız bir çadırın bayrağında var.",
+        "feedback0": "Üçgen yalnız bir çadırın bayrağında var.",
+        "feedback1": "Daire iki bayrakta bulunuyor.",
+        "feedback2": "Yıldız iki bayrakta bulunuyor.",
+        "feedback3": "Baklava hiçbir bayrakta yok."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/0fbdf9886ab6b7f394a654439614a7a13fc5fdeba57a6bd7a02c94a60ce4c4b0.mp3",
+        "solution": "/daily/v3-r1/media/dcd4da4533bb1c5728a2c61076de10581254daa01b3f33a643eb1426bab0f36d.mp3",
+        "feedback0": "/daily/v3-r1/media/dcd4da4533bb1c5728a2c61076de10581254daa01b3f33a643eb1426bab0f36d.mp3",
+        "feedback1": "/daily/v3-r1/media/751bd8851b97ffb1069b66d01a0d9f56c034185374ac568e42beaa42743d17b0.mp3",
+        "feedback2": "/daily/v3-r1/media/7d635f1e65d25f181404abd0844c44d7d8301cefad641499335492c47915b51e.mp3",
+        "feedback3": "/daily/v3-r1/media/fe7802ee126932e6d21d7a2e4ce0fef04069c7404a751b54bcd00b14d283334c.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-02-A10",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-02",
+        "uid": "2027-01-02-A10",
+        "section": "Ana",
+        "code": "03.04",
+        "topicName": "Sınıflandırma ve farklı olanı bulma",
+        "subName": "Bir tek değişiklikle tüm öğelerin farklı olmasını sağlama.",
+        "level": "Zor"
+      },
+      "title": "Çift yüzlü kartların sırrı",
+      "level": "Zor",
+      "prompt": "Dört kartın ön yüzleri üstte, arka yüzleri altta gösteriliyor. Yalnız bir kartı çevireceğiz. Dört görünen işaret de farklı olsun. Hangi kartı çevirmeliyiz?",
+      "img": "/daily/v3-r1/media/eb1b436f202603d01671a67916160064052a0688a1a6a66154fbb5679e29ca74.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/e21f754542be71d249c2db562115c808bdebfdec864c3780394f976bee556a5e.svg",
+          "description": "Birinci kart"
+        },
+        {
+          "img": "/daily/v3-r1/media/72c0c2dbeca8ad625c5199a5360eb0c239f4613df8bcb956103d613b3be097a5.svg",
+          "description": "Üçüncü kart"
+        },
+        {
+          "img": "/daily/v3-r1/media/4972f73d575d69393387be32651ca784051d4b7f2a3ad90917929374c41ae899.svg",
+          "description": "İkinci kart"
+        },
+        {
+          "img": "/daily/v3-r1/media/6f9a3bca8ce3b216d9466bf493ca6ad81ab1aa5d9b9c126635806c28ec80ef7f.svg",
+          "description": "Dördüncü kart"
+        }
+      ],
+      "answer": 1,
+      "steps": [
+        "Ön yüzde iki kez görünen dairelerden birini değiştirmelisin; yeni işaret diğerleriyle aynı olmamalı.",
+        "Üçüncü kart üçgene dönünce dört işaret de farklı: daire, kare, üçgen, yıldız."
+      ],
+      "solution": "Üçüncü kart üçgene dönünce dört işaret de farklı: daire, kare, üçgen, yıldız.",
+      "feedback": [
+        "Birinci kart kareye dönünce iki kare olur.",
+        "Üçüncü kart üçgene dönünce dört işaret de farklı: daire, kare, üçgen, yıldız.",
+        "İkinci kart üçgen olur ama iki daire kalır.",
+        "Dördüncü kart baklava olur ama iki daire kalır."
+      ],
+      "sceneDescription": "Önler daire, kare, daire, yıldız. Arkalar kare, üçgen, üçgen, baklava.",
+      "hint": "Ön yüzde iki kez görünen dairelerden birini değiştirmelisin; yeni işaret diğerleriyle aynı olmamalı.",
+      "audioText": {
+        "prompt": "Dört kartın ön yüzleri üstte, arka yüzleri altta gösteriliyor. Yalnız bir kartı çevireceğiz. Dört görünen işaret de farklı olsun. Hangi kartı çevirmeliyiz?",
+        "solution": "Üçüncü kart üçgene dönünce dört işaret de farklı: daire, kare, üçgen, yıldız.",
+        "feedback0": "Birinci kart kareye dönünce iki kare olur.",
+        "feedback1": "Üçüncü kart üçgene dönünce dört işaret de farklı: daire, kare, üçgen, yıldız.",
+        "feedback2": "İkinci kart üçgen olur ama iki daire kalır.",
+        "feedback3": "Dördüncü kart baklava olur ama iki daire kalır."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/4ed088fb42e408e4e3f1a25dbc010ec1b2cbc6b7448266f5623352f16876bc71.mp3",
+        "solution": "/daily/v3-r1/media/ab0d1c8664f067349ca51cbe2f203b565d7fe9f4ef812612e9f6f761fec5f684.mp3",
+        "feedback0": "/daily/v3-r1/media/671a7c626895fefe5a88bfb76a9cba0f367709189a16e4af3afc1dac9bb50f32.mp3",
+        "feedback1": "/daily/v3-r1/media/ab0d1c8664f067349ca51cbe2f203b565d7fe9f4ef812612e9f6f761fec5f684.mp3",
+        "feedback2": "/daily/v3-r1/media/e4f73bc87d6fb5460a6463beac4addd2ee285bbecd5ec392f29a11872f68c90c.mp3",
+        "feedback3": "/daily/v3-r1/media/ac09da57b562a83458aa198551101a6d1637b6c8e49ff0396e837305781f5c82.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-02-A11",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-02",
+        "uid": "2027-01-02-A11",
+        "section": "Ana",
+        "code": "18.03",
+        "topicName": "Görsel sayma ve dikkat",
+        "subName": "Artma ve azalma hareketlerinin bileşkesini izleme.",
+        "level": "Orta"
+      },
+      "title": "Salyangozun tırmanış günlüğü",
+      "level": "Orta",
+      "prompt": "Salyangoz önce üç basamak yukarı çıkıyor, bir basamak aşağı kayıyor. Sonra tekrar üç basamak çıkıyor ve hemen duruyor. Sıfırdan başladığına göre nerede durur?",
+      "img": "/daily/v3-r1/media/98bc2f4f39991ce4781cc7ef2fd44b249179f8c26346ac058b6c84d3b813831c.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/02bd6b6bc0af231a4a6a584a9b49408981f46e5dc2aa2b3bb415d8dc9a8d0818.svg",
+          "description": "Yedinci basamak"
+        },
+        {
+          "img": "/daily/v3-r1/media/874cf634d75e75800bc2a35758b734b1e0000804fcd79bbb0a7560156a8073a6.svg",
+          "description": "Dördüncü basamak"
+        },
+        {
+          "img": "/daily/v3-r1/media/e6f4f794b4bcc43782d6d92c378b796e9c64e3a023621ddb904312b6724bf344.svg",
+          "description": "Altıncı basamak"
+        },
+        {
+          "img": "/daily/v3-r1/media/98c548995a2384dd30d9a96650f92d4db4f5d7ee5da44a6cfd4971f77e77f623.svg",
+          "description": "Beşinci basamak"
+        }
+      ],
+      "answer": 3,
+      "steps": [
+        "Üçüncü basamağa çık. Bir geri gel, ardından üç ileri say.",
+        "Üçe çıkar, ikiye kayar, beşe çıkar ve durur."
+      ],
+      "solution": "Üçe çıkar, ikiye kayar, beşe çıkar ve durur.",
+      "feedback": [
+        "İki çıkış ve bir kayma toplam yedi değil beş yapar.",
+        "Son çıkışta üç yerine iki basamak sayılmış olabilir.",
+        "Aşağı kaydığı bir basamak unutulmuş.",
+        "Üçe çıkar, ikiye kayar, beşe çıkar ve durur."
+      ],
+      "sceneDescription": "Ahşap direğin üzerinde 0-7 basamak var. Yukarı üç ve aşağı bir ok gösteriliyor.",
+      "hint": "Üçüncü basamağa çık. Bir geri gel, ardından üç ileri say.",
+      "audioText": {
+        "prompt": "Salyangoz önce üç basamak yukarı çıkıyor, bir basamak aşağı kayıyor. Sonra tekrar üç basamak çıkıyor ve hemen duruyor. Sıfırdan başladığına göre nerede durur?",
+        "solution": "Üçe çıkar, ikiye kayar, beşe çıkar ve durur.",
+        "feedback0": "İki çıkış ve bir kayma toplam yedi değil beş yapar.",
+        "feedback1": "Son çıkışta üç yerine iki basamak sayılmış olabilir.",
+        "feedback2": "Aşağı kaydığı bir basamak unutulmuş.",
+        "feedback3": "Üçe çıkar, ikiye kayar, beşe çıkar ve durur."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/d6a75abeb29190bdc083ebbfc2d08fbdf4805ea68c7503b90e3403213a7018d5.mp3",
+        "solution": "/daily/v3-r1/media/76e8ef1c6c7af9cadd41155c45f216e9bea0c227a324250d50b454ee7cb7d36e.mp3",
+        "feedback0": "/daily/v3-r1/media/59c7c81b05b663bf677ea1f129dd267a1bc97c663b102c7638c1a49a2160c1ef.mp3",
+        "feedback1": "/daily/v3-r1/media/64ebc04e3dfa87969e0631eb3a47dc4ea45b215d2548f48cd38c0cbb3e522388.mp3",
+        "feedback2": "/daily/v3-r1/media/d5eb778a3e0e40c283ed358ca5e9d1dfae5d6259c652ee6d786c5b6fed484818.mp3",
+        "feedback3": "/daily/v3-r1/media/76e8ef1c6c7af9cadd41155c45f216e9bea0c227a324250d50b454ee7cb7d36e.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-02-A12",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-02",
+        "uid": "2027-01-02-A12",
+        "section": "Ana",
+        "code": "18.03",
+        "topicName": "Görsel sayma ve dikkat",
+        "subName": "Uzunluk birleştirmede ortak parçayı bir kez sayma.",
+        "level": "Orta"
+      },
+      "title": "Bir kareyi paylaşan iki şerit",
+      "level": "Orta",
+      "prompt": "Mavi şerit dört, kırmızı şerit üç kare uzunluğunda. Uçtaki birer kareyi tam üst üste koyuyoruz. Birleşen şerit kaç kare uzunluğunda olur?",
+      "img": "/daily/v3-r1/media/09458626ce719ecd6be6880cbf085a9543507b044cc3dd42d9b65d029ccab4a1.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/2d436cb871da1d98071d7473ad6c35ae29f69753d4a857164f1cd794d26f706a.svg",
+          "description": "Beş kare"
+        },
+        {
+          "img": "/daily/v3-r1/media/6ac702999524562ae3fa98591681e91f604ca4c5f5fd3af2216991af8e5fd198.svg",
+          "description": "Yedi kare"
+        },
+        {
+          "img": "/daily/v3-r1/media/b64b5714abe9a85dcb9981b0a61e3dcf5203956228ef7b4358249e062c0ea44b.svg",
+          "description": "Altı kare"
+        },
+        {
+          "img": "/daily/v3-r1/media/c76a5b84a383e0142b8cdbeafb44e5a0f5ba1bcc2e6e7a07baa4d4e5a512a102.svg",
+          "description": "Dört kare"
+        }
+      ],
+      "answer": 2,
+      "steps": [
+        "Üst üste gelen iki kare dışarıdan bakınca yalnız bir kare uzunluk kaplar.",
+        "Dört artı üç yedi eder; ortak kareyi bir kez sayınca altı kalır."
+      ],
+      "solution": "Dört artı üç yedi eder; ortak kareyi bir kez sayınca altı kalır.",
+      "feedback": [
+        "İki kare üst üste olsaydı beş olurdu.",
+        "Yedi olması için hiçbir karenin üst üste gelmemesi gerekir.",
+        "Dört artı üç yedi eder; ortak kareyi bir kez sayınca altı kalır.",
+        "Dört olması için kırmızı şeridin tamamı mavi üzerinde olmalıydı."
+      ],
+      "sceneDescription": "Dört mavi ve üç kırmızı karelik iki ayrı şerit. Mavi şeridin sağ ucu ve kırmızı şeridin sol ucu mor çerçeveyle işaretli.",
+      "hint": "Üst üste gelen iki kare dışarıdan bakınca yalnız bir kare uzunluk kaplar.",
+      "audioText": {
+        "prompt": "Mavi şerit dört, kırmızı şerit üç kare uzunluğunda. Uçtaki birer kareyi tam üst üste koyuyoruz. Birleşen şerit kaç kare uzunluğunda olur?",
+        "solution": "Dört artı üç yedi eder; ortak kareyi bir kez sayınca altı kalır.",
+        "feedback0": "İki kare üst üste olsaydı beş olurdu.",
+        "feedback1": "Yedi olması için hiçbir karenin üst üste gelmemesi gerekir.",
+        "feedback2": "Dört artı üç yedi eder; ortak kareyi bir kez sayınca altı kalır.",
+        "feedback3": "Dört olması için kırmızı şeridin tamamı mavi üzerinde olmalıydı."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/a99b6d6008c1daa90d0b9dbf118e5a29d7bd048e0644e2efd9161f4a33272540.mp3",
+        "solution": "/daily/v3-r1/media/de17daad8592bec6ff8129a6579376322e7169b34b09d1682cc7ea39d239b67d.mp3",
+        "feedback0": "/daily/v3-r1/media/4f720ada8eca53c47e8b9b12380940c5842c5e98234fd49e60e53aa42baf348d.mp3",
+        "feedback1": "/daily/v3-r1/media/7fa89322f7d184fb299c833e3a5636f56fe7d3c0e1476b34af138e128036d682.mp3",
+        "feedback2": "/daily/v3-r1/media/de17daad8592bec6ff8129a6579376322e7169b34b09d1682cc7ea39d239b67d.mp3",
+        "feedback3": "/daily/v3-r1/media/f1c05f8299b533fb42b929bde23f783adc8394fe940149cc4755898dd467a517.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-02-A13",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-02",
+        "uid": "2027-01-02-A13",
+        "section": "Ana",
+        "code": "05.05",
+        "topicName": "Onaylı soru kodu 05.14",
+        "subName": "Bir nesnenin dönme hareketi sırasında kapladığı alanı tahmin etme.",
+        "level": "Orta"
+      },
+      "title": "Kapının süpürdüğü alan",
+      "level": "Orta",
+      "prompt": "Kapı sarı menteşenin çevresinde ok yönünde açılıyor. Hareket ederken yeşil alanın üzerinden geçiyor. Hangi kırmızı kutuya çarpmadan tamamen açılabilir?",
+      "img": "/daily/v3-r1/media/1b95a29e185098b85f3522d974b133e4ae6f228310989cafce9c4d413bfc988b.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/6b1494edb02e5846fe78894dfba5960e272014d269d2e1ac24edb130d482bbf6.svg",
+          "description": "Sağ üst köşedeki kutu"
+        },
+        {
+          "img": "/daily/v3-r1/media/29105d71d4ca21298f7c9b51b9464fb2d3cd308f6eb4d2c6d21c661deb80c729.svg",
+          "description": "Yeşil alanın sol üstündeki kutu"
+        },
+        {
+          "img": "/daily/v3-r1/media/0ad73511495c68af1cf1b3b05dfd20dc6633e8e68984699a9409f5c9f4980e2c.svg",
+          "description": "Yeşil alanın sağ altındaki kutu"
+        },
+        {
+          "img": "/daily/v3-r1/media/cd60a0c6abfd78e9227a36e6304f686798077fa9ad4193fcc2412f58e9920b60.svg",
+          "description": "Yeşil alanın dar sol kenarındaki kutu"
+        }
+      ],
+      "answer": 0,
+      "steps": [
+        "Kutunun tümü yeşil alanın dışında kalmalı.",
+        "Sağ üstteki kutu taranan yeşil alanın dışında kalır."
+      ],
+      "solution": "Sağ üstteki kutu taranan yeşil alanın dışında kalır.",
+      "feedback": [
+        "Sağ üstteki kutu taranan yeşil alanın dışında kalır.",
+        "Kutu yeşil bölgenin içinde; kapı geçerken çarpar.",
+        "Kutu yeşil alanın içindedir.",
+        "Kutu kapının açılırken geçtiği bölgededir."
+      ],
+      "sceneDescription": "Kapı dik duruştan sağa doğru dönüyor; taradığı alan yeşil çeyrek daire.",
+      "hint": "Kutunun tümü yeşil alanın dışında kalmalı.",
+      "audioText": {
+        "prompt": "Kapı sarı menteşenin çevresinde ok yönünde açılıyor. Hareket ederken yeşil alanın üzerinden geçiyor. Hangi kırmızı kutuya çarpmadan tamamen açılabilir?",
+        "solution": "Sağ üstteki kutu taranan yeşil alanın dışında kalır.",
+        "feedback0": "Sağ üstteki kutu taranan yeşil alanın dışında kalır.",
+        "feedback1": "Kutu yeşil bölgenin içinde; kapı geçerken çarpar.",
+        "feedback2": "Kutu yeşil alanın içindedir.",
+        "feedback3": "Kutu kapının açılırken geçtiği bölgededir."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/114d289d951c0643437fc67893418ff613d7c3efd15390141c1e58ebae1c4648.mp3",
+        "solution": "/daily/v3-r1/media/5b4b83f475b95490fd1f6fafa242c5f8024343e70f46a61315563759273def8b.mp3",
+        "feedback0": "/daily/v3-r1/media/5b4b83f475b95490fd1f6fafa242c5f8024343e70f46a61315563759273def8b.mp3",
+        "feedback1": "/daily/v3-r1/media/fa4ec58653e541988138bef2b73e052e9095961e4e6ec53e88340d29ae9b410f.mp3",
+        "feedback2": "/daily/v3-r1/media/fd3f4254abeaced2a7363bfc03fa70acd14794e92eabe03d6cc9390a270c9c14.mp3",
+        "feedback3": "/daily/v3-r1/media/6e41ce628c8b5ea0e75a6dbaaead0aa63804e70e00ae5a6501de290df7f12933.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-02-A14",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-02",
+        "uid": "2027-01-02-A14",
+        "section": "Ana",
+        "code": "03.04",
+        "topicName": "Sınıflandırma ve farklı olanı bulma",
+        "subName": "Birden fazla ikili sıralama ipucundan zorunlu konumu çıkarma.",
+        "level": "Orta"
+      },
+      "title": "Kuşların yem sırası",
+      "level": "Orta",
+      "prompt": "Okun solundaki kuş yemini sağdakinden önce alıyor. Üç ok da doğru. Dört kuşun her biri bir kez yem alacak. Üçüncü sırada kesinlikle hangi kuş var?",
+      "img": "/daily/v3-r1/media/fd7a27221aa7e02c6c6e7990529f22d6753bdc0dd458e5f5d45a9fe38a9f4cb6.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/860ed9f3c380bbcb860e46a667cb5c71cf62f905e29a0f6a3dadf2e822eb985d.svg",
+          "description": "Mavi kuş"
+        },
+        {
+          "img": "/daily/v3-r1/media/b4e33d85e75b3352b61aba1e4ee65cd2934bf91aaf1eb50c38c418aab5533c4d.svg",
+          "description": "Kırmızı kuş"
+        },
+        {
+          "img": "/daily/v3-r1/media/b52ab80721ed9b6b56aa5f1e550482a1df66d0ae176f4ab49dc7c90ea53181f1.svg",
+          "description": "Yeşil kuş"
+        },
+        {
+          "img": "/daily/v3-r1/media/ed1183b28eb6cbdb3ead1429657969d040056f5c8ea2dc41dfe4b7fa283d0201.svg",
+          "description": "Sarı kuş"
+        }
+      ],
+      "answer": 1,
+      "steps": [
+        "Kırmızıdan önce yem alan kuşları ve sonra alan kuşu bul.",
+        "Mavi ile sarı ilk iki sırayı paylaşır; kırmızı ikisinden sonra, yeşilden önce yani üçüncüdür."
+      ],
+      "solution": "Mavi ile sarı ilk iki sırayı paylaşır; kırmızı ikisinden sonra, yeşilden önce yani üçüncüdür.",
+      "feedback": [
+        "Mavi kırmızıdan önce, ilk iki sıradan birinde.",
+        "Mavi ile sarı ilk iki sırayı paylaşır; kırmızı ikisinden sonra, yeşilden önce yani üçüncüdür.",
+        "Yeşil kırmızıdan sonra, son sırada.",
+        "Sarı kırmızıdan önce, ilk iki sıradan birinde."
+      ],
+      "sceneDescription": "Mavi kırmızıdan önce, kırmızı yeşilden önce, sarı kırmızıdan önce.",
+      "hint": "Kırmızıdan önce yem alan kuşları ve sonra alan kuşu bul.",
+      "audioText": {
+        "prompt": "Okun solundaki kuş yemini sağdakinden önce alıyor. Üç ok da doğru. Dört kuşun her biri bir kez yem alacak. Üçüncü sırada kesinlikle hangi kuş var?",
+        "solution": "Mavi ile sarı ilk iki sırayı paylaşır; kırmızı ikisinden sonra, yeşilden önce yani üçüncüdür.",
+        "feedback0": "Mavi kırmızıdan önce, ilk iki sıradan birinde.",
+        "feedback1": "Mavi ile sarı ilk iki sırayı paylaşır; kırmızı ikisinden sonra, yeşilden önce yani üçüncüdür.",
+        "feedback2": "Yeşil kırmızıdan sonra, son sırada.",
+        "feedback3": "Sarı kırmızıdan önce, ilk iki sıradan birinde."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/46a2440ebf55b1529ada026b3c4786c21078b0c82477904b9e9285e0ef41ad5a.mp3",
+        "solution": "/daily/v3-r1/media/fc1b8746dfed28accbe7bf83c3402a72fa69a9ac2e7ebc37716cca1910244314.mp3",
+        "feedback0": "/daily/v3-r1/media/6acc9591228e84c28cd5cd5e5ec4b33c4ca904caa73c8a89ffae2cd1b3a06341.mp3",
+        "feedback1": "/daily/v3-r1/media/fc1b8746dfed28accbe7bf83c3402a72fa69a9ac2e7ebc37716cca1910244314.mp3",
+        "feedback2": "/daily/v3-r1/media/07ec6be1ef3a4ccaa1304d2d12a0548da74b5ccf031007b4b97591bd644bc4bc.mp3",
+        "feedback3": "/daily/v3-r1/media/3d61cdec595229c61da0b6784870653696189d574f241679d12952cb6fb6c447.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-02-A15",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-02",
+        "uid": "2027-01-02-A15",
+        "section": "Ana",
+        "code": "05.05",
+        "topicName": "Onaylı soru kodu 05.14",
+        "subName": "İki dik yönden görünüşü değiştirmeyen, örtüşen konumu bulma.",
+        "level": "Zor"
+      },
+      "title": "İki görünüşü koruyan küp",
+      "level": "Zor",
+      "prompt": "Dört küp tek kat hâlinde duruyor. İki yeşil ok yönünden bakınca üç konum da dolu görünüyor. Renkleri önemseme. Bir küpü kaldırınca iki yandan da aynı üç konum dolu kalsın. Hangi küpü kaldırmalıyız?",
+      "img": "/daily/v3-r1/media/0076dfe399eefb7b7fec4b3d8c964714eadcfa173649dc191788cf8c36512357.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/10ffe19a0774de16a54cb1fb7dba914809e9186cba7fd8a58e200abac50f0825.svg",
+          "description": "Mor sağ alt küp"
+        },
+        {
+          "img": "/daily/v3-r1/media/969415f0ee5fc15b454b2d209dc5992df26fbed0e643d87641edec805370e61a.svg",
+          "description": "Mavi üst orta küp"
+        },
+        {
+          "img": "/daily/v3-r1/media/01bae0378c525569da860403010b7c227d6ccb5d40f5788a080587053cc8fd56.svg",
+          "description": "Yeşil orta sol küp"
+        },
+        {
+          "img": "/daily/v3-r1/media/7b494f4c34eb7c3f575584709e4dd191b558d002d2183f9706cccc087e23ce38.svg",
+          "description": "Kırmızı sol üst küp"
+        }
+      ],
+      "answer": 3,
+      "steps": [
+        "Kaldırılan küpün hem yatay sırasında hem dikey sütununda başka bir küp kalmalı.",
+        "Kırmızının sırasında mavi, sütununda yeşil kalır; iki görünüş de üç konumu korur."
+      ],
+      "solution": "Kırmızının sırasında mavi, sütununda yeşil kalır; iki görünüş de üç konumu korur.",
+      "feedback": [
+        "Mor hem son sıra hem son sütundaki tek küp; ikisi de boş kalır.",
+        "Mavi kaldırılırsa orta sütun boş kalır.",
+        "Yeşil kaldırılırsa orta sıra boş kalır.",
+        "Kırmızının sırasında mavi, sütununda yeşil kalır; iki görünüş de üç konumu korur."
+      ],
+      "sceneDescription": "Tepeden plan: kırmızı sol üst, mavi üst orta, yeşil orta sol, mor sağ alt. Soldan ve alttan bakıldığında üç konumun hepsi dolu. Görünüşler renk değil küp sayısını gösterir.",
+      "hint": "Kaldırılan küpün hem yatay sırasında hem dikey sütununda başka bir küp kalmalı.",
+      "audioText": {
+        "prompt": "Dört küp tek kat hâlinde duruyor. İki yeşil ok yönünden bakınca üç konum da dolu görünüyor. Renkleri önemseme. Bir küpü kaldırınca iki yandan da aynı üç konum dolu kalsın. Hangi küpü kaldırmalıyız?",
+        "solution": "Kırmızının sırasında mavi, sütununda yeşil kalır; iki görünüş de üç konumu korur.",
+        "feedback0": "Mor hem son sıra hem son sütundaki tek küp; ikisi de boş kalır.",
+        "feedback1": "Mavi kaldırılırsa orta sütun boş kalır.",
+        "feedback2": "Yeşil kaldırılırsa orta sıra boş kalır.",
+        "feedback3": "Kırmızının sırasında mavi, sütununda yeşil kalır; iki görünüş de üç konumu korur."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/0142b057719a3a4748512e985bddf8cceb188b76772942fc2bf840d997005039.mp3",
+        "solution": "/daily/v3-r1/media/fd34ed5ca3152bdac0c714e54affec98f9f4856ec1d2e286e7176747598c51f4.mp3",
+        "feedback0": "/daily/v3-r1/media/4973e16547d299911854bdaf81d89a0caa0609d11707a7985ee4cffc62b857eb.mp3",
+        "feedback1": "/daily/v3-r1/media/b6dbc76db4d756a52618475c69156d8ad180a5d62a562b14c52c2b41abe7718d.mp3",
+        "feedback2": "/daily/v3-r1/media/8d3f6722d2cf22bac3c63fd53d02695ee387ab99e4e3729bfb4d3862c942afe6.mp3",
+        "feedback3": "/daily/v3-r1/media/fd34ed5ca3152bdac0c714e54affec98f9f4856ec1d2e286e7176747598c51f4.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-02-A16",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-02",
+        "uid": "2027-01-02-A16",
+        "section": "Ana",
+        "code": "05.05",
+        "topicName": "Onaylı soru kodu 05.14",
+        "subName": "Alan ile yüksekliği ayrı ayrı karşılaştırma.",
+        "level": "Orta"
+      },
+      "title": "Alçak ama daha büyük mozaik",
+      "level": "Orta",
+      "prompt": "Her küçük kare aynı büyüklükte. Mavi mozaikten daha fazla kare kaplayan ama yüksekliği daha az olan mozaik hangisi?",
+      "img": "/daily/v3-r1/media/c46f21ce6da9d40b1ebd3738aedbea079a42f54127ce3db9bf190cb0fc39ff25.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/96b7a340dc28df6789d10fc87dc2df9937e37b985341011ad5a7d374be147eda.svg",
+          "description": "Altı kare, iki sıra yüksek"
+        },
+        {
+          "img": "/daily/v3-r1/media/89198dd16288705a89a446ed0a3d82b7069afac048a4c51bb91936362152ff30.svg",
+          "description": "Dört kare, bir sıra yüksek"
+        },
+        {
+          "img": "/daily/v3-r1/media/7c050394a65c432c86d497ebe58cf3d00af3e53d2d4f4e1fed7445a15c727946.svg",
+          "description": "Altı kare, dört sıra yüksek"
+        },
+        {
+          "img": "/daily/v3-r1/media/a1703b25219f869b132baad719d52d0f1c29a88ea9c62bbd07588f0dc38969d8.svg",
+          "description": "Altı kare, dört sıra yüksek ve basamaklı"
+        }
+      ],
+      "answer": 0,
+      "steps": [
+        "Önce toplam kareyi say, sonra kaç sıra yüksek olduğunu kontrol et.",
+        "Altı kare beşten fazla, iki sıra üçten az."
+      ],
+      "solution": "Altı kare beşten fazla, iki sıra üçten az.",
+      "feedback": [
+        "Altı kare beşten fazla, iki sıra üçten az.",
+        "Dört kare beşten az.",
+        "Altı kare yeter ama dört sıra referanstan daha yüksek.",
+        "Kare sayısı fazla ama dört sıra yüksekliği var."
+      ],
+      "sceneDescription": "Mavi mozaik beş kareden oluşuyor ve üç kare yüksekliğinde.",
+      "hint": "Önce toplam kareyi say, sonra kaç sıra yüksek olduğunu kontrol et.",
+      "audioText": {
+        "prompt": "Her küçük kare aynı büyüklükte. Mavi mozaikten daha fazla kare kaplayan ama yüksekliği daha az olan mozaik hangisi?",
+        "solution": "Altı kare beşten fazla, iki sıra üçten az.",
+        "feedback0": "Altı kare beşten fazla, iki sıra üçten az.",
+        "feedback1": "Dört kare beşten az.",
+        "feedback2": "Altı kare yeter ama dört sıra referanstan daha yüksek.",
+        "feedback3": "Kare sayısı fazla ama dört sıra yüksekliği var."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/cd7267a02cb4040ccd1747693d52a5a96dd68e764a55e14579bb63cede330ffe.mp3",
+        "solution": "/daily/v3-r1/media/4929990b793e74ec8dd34da2a5aa634e1c701eb27691b1e80077d87616fe7a6e.mp3",
+        "feedback0": "/daily/v3-r1/media/4929990b793e74ec8dd34da2a5aa634e1c701eb27691b1e80077d87616fe7a6e.mp3",
+        "feedback1": "/daily/v3-r1/media/ae5dc387d769d3935fe7e850467bcd40f90c45f69cec9d81c17859a0b5ec8a8d.mp3",
+        "feedback2": "/daily/v3-r1/media/30fe7a65cbc66ae5d7343246620fa17a505df7ad6a17e1d25b38af00c5fcce77.mp3",
+        "feedback3": "/daily/v3-r1/media/4b3ccfada697b9a3ad91e5cccd76644347d6b5be22c551f4cbe2e8e3c45e2bd7.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-02-A17",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-02",
+        "uid": "2027-01-02-A17",
+        "section": "Ana",
+        "code": "05.05",
+        "topicName": "Onaylı soru kodu 05.14",
+        "subName": "Bir çokgeni istenen kenar sayılarına sahip bölgelere ayırma.",
+        "level": "Orta"
+      },
+      "title": "Altı köşeli buz levhası",
+      "level": "Orta",
+      "prompt": "Sarı köşelerden ikisini düz bir çizgiyle birleştir. Levhada dört kenarlı iki ayrı parça oluşsun. Hangi çizgi doğru?",
+      "img": "/daily/v3-r1/media/ab1eb9cf18b9f575224b60f40a27e0a1e97aa6c982e0c0bb349c6b6b5add186c.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/4c515d2a523300da48f0f41d505dec65ee50d0a49901039971233665e5a5e104.svg",
+          "description": "Sağ üst ile sol üst birleşiyor"
+        },
+        {
+          "img": "/daily/v3-r1/media/ef4c1135fc6de93493dbb8fece2d10dcef5dc126e4bd23ae0cb3354dd6112428.svg",
+          "description": "Üst köşe ile sağ alt birleşiyor"
+        },
+        {
+          "img": "/daily/v3-r1/media/bae71329e75ca1663bcf6ffc2e98ab9889c230b5d33100e088ca50d3c496a25b.svg",
+          "description": "Üst köşe ile alt köşe birleşiyor"
+        },
+        {
+          "img": "/daily/v3-r1/media/031dd80eccff73bab693108a883256c8721b608e49768a8374e7b1ee0048b62e.svg",
+          "description": "Sağ alt ile alt köşe birleşiyor"
+        }
+      ],
+      "answer": 2,
+      "steps": [
+        "Çizginin iki yanında oluşan kenarları ayrı ayrı say.",
+        "Bir tarafta üç eski kenar ve bir yeni kenar; diğer tarafta da dört kenar var."
+      ],
+      "solution": "Bir tarafta üç eski kenar ve bir yeni kenar; diğer tarafta da dört kenar var.",
+      "feedback": [
+        "Bir üçgen ile beş kenarlı levha oluşur.",
+        "Bir üçgen ile beş kenarlı levha oluşur.",
+        "Bir tarafta üç eski kenar ve bir yeni kenar; diğer tarafta da dört kenar var.",
+        "Bu çizgi levhanın kendi kenarıdır; levhayı ikiye ayırmaz."
+      ],
+      "sceneDescription": "Altı köşeli dışbükey levha.",
+      "hint": "Çizginin iki yanında oluşan kenarları ayrı ayrı say.",
+      "audioText": {
+        "prompt": "Sarı köşelerden ikisini düz bir çizgiyle birleştir. Levhada dört kenarlı iki ayrı parça oluşsun. Hangi çizgi doğru?",
+        "solution": "Bir tarafta üç eski kenar ve bir yeni kenar; diğer tarafta da dört kenar var.",
+        "feedback0": "Bir üçgen ile beş kenarlı levha oluşur.",
+        "feedback1": "Bir üçgen ile beş kenarlı levha oluşur.",
+        "feedback2": "Bir tarafta üç eski kenar ve bir yeni kenar; diğer tarafta da dört kenar var.",
+        "feedback3": "Bu çizgi levhanın kendi kenarıdır; levhayı ikiye ayırmaz."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/e00befd800028c714ac44a47dc91a1a7888f8fb9b366a75a28556a3ef19b2977.mp3",
+        "solution": "/daily/v3-r1/media/3e5cd508a81c74850deb702bf6c07274633f9aca80ae4200078351f003d6641d.mp3",
+        "feedback0": "/daily/v3-r1/media/3b5d67b01abdc5d8aa26078de421a2b8bf0cc198696662f022ba83e5002e7707.mp3",
+        "feedback1": "/daily/v3-r1/media/3b5d67b01abdc5d8aa26078de421a2b8bf0cc198696662f022ba83e5002e7707.mp3",
+        "feedback2": "/daily/v3-r1/media/3e5cd508a81c74850deb702bf6c07274633f9aca80ae4200078351f003d6641d.mp3",
+        "feedback3": "/daily/v3-r1/media/04e91491721fb8cdd703898bd80e39bf4778162bc27444bedf40414886bf06fa.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-02-A18",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-02",
+        "uid": "2027-01-02-A18",
+        "section": "Ana",
+        "code": "23.02",
+        "topicName": "Kodlama, labirent, planlama ve strateji",
+        "subName": "Yönlü bağlantılarda tüm geçerli güzergâhları çakışmadan sayma.",
+        "level": "Zor"
+      },
+      "title": "Yıldıza kaç farklı yol var?",
+      "level": "Zor",
+      "prompt": "Bayraktan başla, okları yalnız gösterdikleri yönde izle. Yıldıza varmak için kaç farklı yol kullanabilirsin? Ayrılan yollar sonra birleşse bile ayrı sayılır.",
+      "img": "/daily/v3-r1/media/936f0c06d53efb2354a3c7a2249d9abb41f1e848573db6e3ffa8cde3c1deca84.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/a419f8bf2d2d9fe4aa43deeb8d5599ce7df2d54d9a083196a62e4538121423c0.svg",
+          "description": "Altı yol"
+        },
+        {
+          "img": "/daily/v3-r1/media/815ef7376bd6b661d455f93298c70d6d95ffc9fb52d892b44ef40984a9d1b6a6.svg",
+          "description": "Üç yol"
+        },
+        {
+          "img": "/daily/v3-r1/media/4b3ecc66635b3df4681d4925d57023b5a44a375a0e83fd33776fbca3280f862f.svg",
+          "description": "Beş yol"
+        },
+        {
+          "img": "/daily/v3-r1/media/642f8efc95571695541cb81c656cd33401f287752308b0133dd901fa321ed613.svg",
+          "description": "Dört yol"
+        }
+      ],
+      "answer": 3,
+      "steps": [
+        "İlk ayrımda iki seçeneğin var. Her birinden kaç şekilde yıldız yoluna çıkılabiliyor?",
+        "Üst koldan iki, alt koldan iki farklı yol çıkar. Toplam dört."
+      ],
+      "solution": "Üst koldan iki, alt koldan iki farklı yol çıkar. Toplam dört.",
+      "feedback": [
+        "İlk iki koldan her biri üç değil iki seçeneğe ayrılıyor.",
+        "Orta düğüme üst koldan da alt koldan da gidilir; bu iki yol farklı.",
+        "Üst ve alttaki ikişer yola ek başka yol yok.",
+        "Üst koldan iki, alt koldan iki farklı yol çıkar. Toplam dört."
+      ],
+      "sceneDescription": "Başlangıçtan iki kola ayrılıyor. Üst kol üst ve orta düğüme, alt kol orta ve alt düğüme ayrılıyor. Üç düğüm de yıldızda birleşiyor.",
+      "hint": "İlk ayrımda iki seçeneğin var. Her birinden kaç şekilde yıldız yoluna çıkılabiliyor?",
+      "audioText": {
+        "prompt": "Bayraktan başla, okları yalnız gösterdikleri yönde izle. Yıldıza varmak için kaç farklı yol kullanabilirsin? Ayrılan yollar sonra birleşse bile ayrı sayılır.",
+        "solution": "Üst koldan iki, alt koldan iki farklı yol çıkar. Toplam dört.",
+        "feedback0": "İlk iki koldan her biri üç değil iki seçeneğe ayrılıyor.",
+        "feedback1": "Orta düğüme üst koldan da alt koldan da gidilir; bu iki yol farklı.",
+        "feedback2": "Üst ve alttaki ikişer yola ek başka yol yok.",
+        "feedback3": "Üst koldan iki, alt koldan iki farklı yol çıkar. Toplam dört."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/f4aa4302712fe38c3bef0a437249e3112089dbc8ff03b67f3bbfb724b87b22ed.mp3",
+        "solution": "/daily/v3-r1/media/c694ec17616c87fba0107a86b445f2eee3ee5335cb141b6827ba3cf16ec5d743.mp3",
+        "feedback0": "/daily/v3-r1/media/941057409c8c99f81a5280798c11ec5f22afb2a560e2cbbc592b426844e9fba4.mp3",
+        "feedback1": "/daily/v3-r1/media/65bc6568b321c412e91595789d5b287cb0bd6e66b789a9f455470ea861e36aa6.mp3",
+        "feedback2": "/daily/v3-r1/media/a5d0b8101663ecd964575f4d62241508e59e0842eaef0bb38ee5fcd47b611f77.mp3",
+        "feedback3": "/daily/v3-r1/media/c694ec17616c87fba0107a86b445f2eee3ee5335cb141b6827ba3cf16ec5d743.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-02-A19",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-02",
+        "uid": "2027-01-02-A19",
+        "section": "Ana",
+        "code": "04.06",
+        "topicName": "Matrisler",
+        "subName": "Sembolik sırayı iki yönden okuma ve eşleşen konumları karşılaştırma.",
+        "level": "Orta"
+      },
+      "title": "İki uçtan aynı okunan süsler",
+      "level": "Orta",
+      "prompt": "Örnekte işaretleri hangi uçtan okumaya başlarsan başla aynı sıra oluşuyor. Hangi beş işaretli süs de böyle?",
+      "img": "/daily/v3-r1/media/5f46a7147b253cafcaf753ffffc9f335939b77aeabbd0e83982d962b8a39c904.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/fa7881fe7dc94fe1122d9d87d7c35f90d460846813bbb6c97643ba410609c482.svg",
+          "description": "Daire, üçgen, yıldız, daire, üçgen"
+        },
+        {
+          "img": "/daily/v3-r1/media/d6a2f9452d505c8ec7c5a0405ee1687b6466a621a2d5c54c8cea7376273f6154.svg",
+          "description": "Daire, üçgen, yıldız, üçgen, daire"
+        },
+        {
+          "img": "/daily/v3-r1/media/a811ce66a350a99da5a5faf189be7b3f6a9f977d82e1161f6215fb6005bcd817.svg",
+          "description": "Daire, yıldız, üçgen, yıldız, kare"
+        },
+        {
+          "img": "/daily/v3-r1/media/ba7d6fa075c8bb97fd90b34354328579f02809439416ba50790894f06a681659.svg",
+          "description": "Daire, kare, üçgen, baklava, daire"
+        }
+      ],
+      "answer": 1,
+      "steps": [
+        "Önce iki uçtaki işaretleri, sonra uçlardan bir içeri girince gelen işaretleri karşılaştır.",
+        "İki uç da daire, içteki ikili üçgen, orta yıldız. İki yön aynı sıra."
+      ],
+      "solution": "İki uç da daire, içteki ikili üçgen, orta yıldız. İki yön aynı sıra.",
+      "feedback": [
+        "İki uç farklı.",
+        "İki uç da daire, içteki ikili üçgen, orta yıldız. İki yön aynı sıra.",
+        "İki uç daire ve kare; farklı.",
+        "Uçlar aynı ama ikinci ve dördüncü işaretler farklı."
+      ],
+      "sceneDescription": "Daire, üçgen, daire; iki uçtan da aynı sıra.",
+      "hint": "Önce iki uçtaki işaretleri, sonra uçlardan bir içeri girince gelen işaretleri karşılaştır.",
+      "audioText": {
+        "prompt": "Örnekte işaretleri hangi uçtan okumaya başlarsan başla aynı sıra oluşuyor. Hangi beş işaretli süs de böyle?",
+        "solution": "İki uç da daire, içteki ikili üçgen, orta yıldız. İki yön aynı sıra.",
+        "feedback0": "İki uç farklı.",
+        "feedback1": "İki uç da daire, içteki ikili üçgen, orta yıldız. İki yön aynı sıra.",
+        "feedback2": "İki uç daire ve kare; farklı.",
+        "feedback3": "Uçlar aynı ama ikinci ve dördüncü işaretler farklı."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/93ccc3900369330c89181c4c2c0a650b108a431bc5a35d071aa5b9a99bd08e15.mp3",
+        "solution": "/daily/v3-r1/media/9eea1cc133858c7c419fcbcc5a10bd881545f1ef350d94d55af429f16307b2d2.mp3",
+        "feedback0": "/daily/v3-r1/media/d0a022dc7c89acdb58b2479dcc54246cfcf13a598b0c2098a04624d9aa4bb50f.mp3",
+        "feedback1": "/daily/v3-r1/media/9eea1cc133858c7c419fcbcc5a10bd881545f1ef350d94d55af429f16307b2d2.mp3",
+        "feedback2": "/daily/v3-r1/media/e54d3742211efa2d8db8f48e32937cee3fa341cbf02d4a942a49af09a130dd28.mp3",
+        "feedback3": "/daily/v3-r1/media/858d89163a5298820c2cfb00ef68d4857ba81d99f5eedc0425ff182f583542b8.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-02-A20",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-02",
+        "uid": "2027-01-02-A20",
+        "section": "Ana",
+        "code": "03.04",
+        "topicName": "Sınıflandırma ve farklı olanı bulma",
+        "subName": "İçerme ilişkisini çok adımlı sıraya dönüştürme.",
+        "level": "Orta"
+      },
+      "title": "İç içe saklanan kutular",
+      "level": "Orta",
+      "prompt": "Mavi kutunun içinde kırmızı kutu, kırmızının içinde yeşil kutu var. En dıştaki kutudan başlayıp kutuları sırayla açarsak hangi sıra çıkar?",
+      "img": "/daily/v3-r1/media/7f1e29f715ba26da02896b5252171baaf3aaff97e6d1ef4d83e6b067e1fe0ac1.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/01e2411f9665ba3ac127d7997862996de559de5500b7c5e81caf895571f06437.svg",
+          "description": "Kırmızı, mavi, yeşil"
+        },
+        {
+          "img": "/daily/v3-r1/media/391ec745e298dfbacdbab3b9a72bab006f3174753b77409f339aa28123c74d58.svg",
+          "description": "Mavi, yeşil, kırmızı"
+        },
+        {
+          "img": "/daily/v3-r1/media/499b8fe1d5c639f46ab202f295f190e03d9d1d78ffed6476ed8ca27b93f01c02.svg",
+          "description": "Mavi, kırmızı, yeşil"
+        },
+        {
+          "img": "/daily/v3-r1/media/9c69f416a7edb15b4f1db1319c3bccfe0693c7d007c208c83b6b286503bff0db.svg",
+          "description": "Yeşil, kırmızı, mavi"
+        }
+      ],
+      "answer": 2,
+      "steps": [
+        "Önce dıştaki kutu açılır; içindekine ancak ondan sonra ulaşılır.",
+        "Önce mavi, ardından kırmızı ve en son yeşil açılır."
+      ],
+      "solution": "Önce mavi, ardından kırmızı ve en son yeşil açılır.",
+      "feedback": [
+        "Kırmızı mavi açılmadan görünmez.",
+        "Mavide doğrudan yeşil değil, kırmızı var.",
+        "Önce mavi, ardından kırmızı ve en son yeşil açılır.",
+        "Yeşil en içte; önce açılamaz."
+      ],
+      "sceneDescription": "Mavi kutunun içinde kırmızı; kırmızı kutunun içinde yeşil.",
+      "hint": "Önce dıştaki kutu açılır; içindekine ancak ondan sonra ulaşılır.",
+      "audioText": {
+        "prompt": "Mavi kutunun içinde kırmızı kutu, kırmızının içinde yeşil kutu var. En dıştaki kutudan başlayıp kutuları sırayla açarsak hangi sıra çıkar?",
+        "solution": "Önce mavi, ardından kırmızı ve en son yeşil açılır.",
+        "feedback0": "Kırmızı mavi açılmadan görünmez.",
+        "feedback1": "Mavide doğrudan yeşil değil, kırmızı var.",
+        "feedback2": "Önce mavi, ardından kırmızı ve en son yeşil açılır.",
+        "feedback3": "Yeşil en içte; önce açılamaz."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/2e7de5239c92eaca68c7d7e82c707cc802a0ac2c78fc4a96818d386946d3b026.mp3",
+        "solution": "/daily/v3-r1/media/5cebc328483cf63f3dd959fb2828e83af102e32e36625767b5d5e8bee7cd25b2.mp3",
+        "feedback0": "/daily/v3-r1/media/0ce13d76a2072ec49fa35ab66b700d77414e5a751a68d2cecfce989de75f6702.mp3",
+        "feedback1": "/daily/v3-r1/media/05d85c84f908a64c6e25bf5c1758ba8575222a6d7532f97e21f9754df02c6d34.mp3",
+        "feedback2": "/daily/v3-r1/media/5cebc328483cf63f3dd959fb2828e83af102e32e36625767b5d5e8bee7cd25b2.mp3",
+        "feedback3": "/daily/v3-r1/media/e2b8c0495bf15e80563f5dee876fa49929bd65ac8fdef03a222250e95339837a.mp3"
+      }
+    }
+  ],
+  "bonus": [
+    {
+      "id": "D-2027-01-02-B01",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-02",
+        "uid": "2027-01-02-B01",
+        "section": "Bonus",
+        "code": "08.06",
+        "topicName": "Parça-bütün ilişkisi ve yapboz",
+        "subName": "Ana parçayı yan ayrıntılardan ayırarak miktarı belirleme.",
+        "level": "Kolay"
+      },
+      "title": "Kar tanesinin ana kolları",
+      "level": "Kolay",
+      "prompt": "Kar tanesi süslerinin merkezinden çıkan ana kolları say. Küçük yan dalları sayma. Hangi süsün tam altı ana kolu var?",
+      "img": "/daily/v3-r1/media/39ceafc993fcfaa882f3e915fd99da885e4a5d0935e648b587c29973fcd095b9.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/aae534c5cd0870de45eb9dead46ce569c077ac22e8836eced85da0ca74189bca.svg",
+          "description": "Beş ana kol"
+        },
+        {
+          "img": "/daily/v3-r1/media/10174905ccf3d062031a485c0d51edb24f1e5855b8f820be79c732a50255f066.svg",
+          "description": "Dört ana kol"
+        },
+        {
+          "img": "/daily/v3-r1/media/6310a01c7608dbcb0d525e9d135a7272545c6c8c6441f388625ba6433f0fd1f7.svg",
+          "description": "Altı ana kol"
+        },
+        {
+          "img": "/daily/v3-r1/media/890d850026ca79f903e40cd26b93272beebb94e2d4234a4e8243530b209b70c2.svg",
+          "description": "Sekiz ana kol"
+        }
+      ],
+      "answer": 2,
+      "steps": [
+        "Parmağınla merkezden çıkan her uzun kolu bir kez takip et.",
+        "Merkezden dışarı tam altı uzun kol çıkıyor."
+      ],
+      "solution": "Merkezden dışarı tam altı uzun kol çıkıyor.",
+      "feedback": [
+        "Beş uzun kol var.",
+        "Dört uzun kol var.",
+        "Merkezden dışarı tam altı uzun kol çıkıyor.",
+        "Sekiz uzun kol var."
+      ],
+      "sceneDescription": "Merkezden çıkan üç uzun kol, her kolun küçük yan dalları var.",
+      "hint": "Parmağınla merkezden çıkan her uzun kolu bir kez takip et.",
+      "audioText": {
+        "prompt": "Kar tanesi süslerinin merkezinden çıkan ana kolları say. Küçük yan dalları sayma. Hangi süsün tam altı ana kolu var?",
+        "solution": "Merkezden dışarı tam altı uzun kol çıkıyor.",
+        "feedback0": "Beş uzun kol var.",
+        "feedback1": "Dört uzun kol var.",
+        "feedback2": "Merkezden dışarı tam altı uzun kol çıkıyor.",
+        "feedback3": "Sekiz uzun kol var."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/1c4c09297381c71d02589359127dbd41181c85dc21c886611be4e26be7b01701.mp3",
+        "solution": "/daily/v3-r1/media/a419120103efe6233492696b9219861bd378fbe664f86f515512d7e28002c193.mp3",
+        "feedback0": "/daily/v3-r1/media/749e2aa6a2f64c3812c42f2ed79ad49fe7d8538c151d7a91d52601f435a28e3b.mp3",
+        "feedback1": "/daily/v3-r1/media/bc4f84568d331932c9bf7e7cc046182da3125efefa1ba781569bc718da4ee1f6.mp3",
+        "feedback2": "/daily/v3-r1/media/a419120103efe6233492696b9219861bd378fbe664f86f515512d7e28002c193.mp3",
+        "feedback3": "/daily/v3-r1/media/d92a681044692c53bb9827a3d593d2989bce49b61da2de7e39ba9f1caadb9167.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-02-B02",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-02",
+        "uid": "2027-01-02-B02",
+        "section": "Bonus",
+        "code": "18.03",
+        "topicName": "Görsel sayma ve dikkat",
+        "subName": "Görünür parçalardan iki nesnenin toplam miktarını bulma.",
+        "level": "Orta"
+      },
+      "title": "Oyuncak araçların altı tekeri",
+      "level": "Orta",
+      "prompt": "Oyuncak garajındaki iki aracın tekerlerini birlikte say. Hangi iki aracın toplam altı tekeri var? Resimler yukarıdan görünüş.",
+      "img": "/daily/v3-r1/media/107bb1b17013b4579a2273bce40d3916a990ea1fd522b938aac8ec31850e14a5.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/29cf29bf9e292ca368dd8dfcf77594af2d4abb97e8b88e9254e780900702ada3.svg",
+          "description": "Dört ve üç tekerli araç"
+        },
+        {
+          "img": "/daily/v3-r1/media/bcd2084c7c1eeb29a6a89988fd5b135cce6c9d9e855a1288a7c0c6dd9a5b3703.svg",
+          "description": "İki dört tekerli araç"
+        },
+        {
+          "img": "/daily/v3-r1/media/a202c40d13186e7bd8035e4a462f3a9cf8a44dd6083c60a2e56329a221032387.svg",
+          "description": "İki ve üç tekerli araç"
+        },
+        {
+          "img": "/daily/v3-r1/media/4588e11ea0bfcff7729620ae6a4396ecc5132a149e2cbed67010daca64b63f20.svg",
+          "description": "İki ve dört tekerli araç"
+        }
+      ],
+      "answer": 3,
+      "steps": [
+        "İki aracın tekerlerini ayrı sayıp topla.",
+        "İki artı dört altı eder."
+      ],
+      "solution": "İki artı dört altı eder.",
+      "feedback": [
+        "Dört artı üç yedi.",
+        "Dört artı dört sekiz.",
+        "İki artı üç beş.",
+        "İki artı dört altı eder."
+      ],
+      "sceneDescription": "İki tekerli kırmızı motosiklet, dört tekerli yeşil araba, üç tekerli mor araç.",
+      "hint": "İki aracın tekerlerini ayrı sayıp topla.",
+      "audioText": {
+        "prompt": "Oyuncak garajındaki iki aracın tekerlerini birlikte say. Hangi iki aracın toplam altı tekeri var? Resimler yukarıdan görünüş.",
+        "solution": "İki artı dört altı eder.",
+        "feedback0": "Dört artı üç yedi.",
+        "feedback1": "Dört artı dört sekiz.",
+        "feedback2": "İki artı üç beş.",
+        "feedback3": "İki artı dört altı eder."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/71cd71761e33194a6e7e0498dddba4dfe488dcd8462b311160bee76dfc362783.mp3",
+        "solution": "/daily/v3-r1/media/441033118019fb2a4652aa7c8dd9f111400bae4edf5a61b2a6fb0509a72fc471.mp3",
+        "feedback0": "/daily/v3-r1/media/88b48593f22e1337a4443b15e0a9dcfc4ca35572f11937aa2cfd4150f685d92f.mp3",
+        "feedback1": "/daily/v3-r1/media/04b6044b399ccf6c3deb47c980c71253a358f5f7fa25c440f0652227dff48d64.mp3",
+        "feedback2": "/daily/v3-r1/media/87ed9b6a89542c6db93f4dd1de2cef4ccd277a34be72524a8dd9842aeecf43bd.mp3",
+        "feedback3": "/daily/v3-r1/media/441033118019fb2a4652aa7c8dd9f111400bae4edf5a61b2a6fb0509a72fc471.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-02-B03",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-02",
+        "uid": "2027-01-02-B03",
+        "section": "Bonus",
+        "code": "04.06",
+        "topicName": "Matrisler",
+        "subName": "Değişen boş alanın izin verdiği iki ardışık hamleyi planlama.",
+        "level": "Zor"
+      },
+      "title": "Boş karede kayan üç taş",
+      "level": "Zor",
+      "prompt": "Bir hamlede boş karenin kenar komşusu olan bir taşı boş kareye kaydırabilirsin. Çapraz hareket yok. İlk düzeni iki hamlede, fakat tek hamlede değil, hangi düzene çevirebilirsin?",
+      "img": "/daily/v3-r1/media/4eaea5c3778257088dd54db5966c354f3d0bc295db8b362cccee718f708fd39a.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/aa2f1ef2b1f9fd749e247bda07ca93a5d26c97d99d40d80600fa2b2a287feb05.svg",
+          "description": "Üstte daire ve kare; alt sol boş, alt sağ üçgen"
+        },
+        {
+          "img": "/daily/v3-r1/media/a425552360ce0d50baf7e0a908c914793429ae7dd36c801281ef6c3a58f42939.svg",
+          "description": "Üst sol boş, üst sağ daire; alt sol üçgen, alt sağ kare"
+        },
+        {
+          "img": "/daily/v3-r1/media/45d9c4df82a2de05646e9ad2c2f29432fc655ecb1967567767566ab351f51785.svg",
+          "description": "Üstte üçgen ve kare; alt sol daire, alt sağ boş"
+        },
+        {
+          "img": "/daily/v3-r1/media/ba573540b1d2252f9af0a3c5107464f8df156910b9f05cba69ebd661a7c5be60.svg",
+          "description": "Üstte daire ve üçgen; alt sol kare, alt sağ boş"
+        }
+      ],
+      "answer": 1,
+      "steps": [
+        "Her hamlede boş yer de yer değiştirir. İlk hamle olarak kırmızı kareyi aşağı kaydırmayı dene.",
+        "Önce sağ üstteki kareyi aşağı, sonra sol üstteki daireyi sağa kaydır. Boş yer sol üstte olur."
+      ],
+      "solution": "Önce sağ üstteki kareyi aşağı, sonra sol üstteki daireyi sağa kaydır. Boş yer sol üstte olur.",
+      "feedback": [
+        "Bu düzen tek hamlede oluşur; soru iki hamle ve tek hamlede olmama koşulu istiyor.",
+        "Önce sağ üstteki kareyi aşağı, sonra sol üstteki daireyi sağa kaydır. Boş yer sol üstte olur.",
+        "Bu düzen iki hamlede oluşmaz; boş kareyi ilk yerine döndürürken ilk hareketi geri almak gerekir.",
+        "İki hamlede bu şekilde üçgen ve kareyi yer değiştiremezsin."
+      ],
+      "sceneDescription": "Üstte mavi daire, kırmızı kare; altta yeşil üçgen, boş yer.",
+      "hint": "Her hamlede boş yer de yer değiştirir. İlk hamle olarak kırmızı kareyi aşağı kaydırmayı dene.",
+      "audioText": {
+        "prompt": "Bir hamlede boş karenin kenar komşusu olan bir taşı boş kareye kaydırabilirsin. Çapraz hareket yok. İlk düzeni iki hamlede, fakat tek hamlede değil, hangi düzene çevirebilirsin?",
+        "solution": "Önce sağ üstteki kareyi aşağı, sonra sol üstteki daireyi sağa kaydır. Boş yer sol üstte olur.",
+        "feedback0": "Bu düzen tek hamlede oluşur; soru iki hamle ve tek hamlede olmama koşulu istiyor.",
+        "feedback1": "Önce sağ üstteki kareyi aşağı, sonra sol üstteki daireyi sağa kaydır. Boş yer sol üstte olur.",
+        "feedback2": "Bu düzen iki hamlede oluşmaz; boş kareyi ilk yerine döndürürken ilk hareketi geri almak gerekir.",
+        "feedback3": "İki hamlede bu şekilde üçgen ve kareyi yer değiştiremezsin."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/572c0bdc7dce766bba0ff7a62a4c31d971d0c9e221978079a3a81164fb3102c9.mp3",
+        "solution": "/daily/v3-r1/media/991474e35415ae3571661d440af6b4c8542f17c3f53457f1d3128197857f15dd.mp3",
+        "feedback0": "/daily/v3-r1/media/46f3541ed09f70194da4935e5a21afdda3e498dff29025f852264abf81d0d3c6.mp3",
+        "feedback1": "/daily/v3-r1/media/991474e35415ae3571661d440af6b4c8542f17c3f53457f1d3128197857f15dd.mp3",
+        "feedback2": "/daily/v3-r1/media/e29e0084d6f436cc0275e5e8a4db1f0c81a7113e7270a031614dfc230363f120.mp3",
+        "feedback3": "/daily/v3-r1/media/119cfe6647b7632e61ec8d3711c9c75f3210007a0e425b9c13e33d6b6232d682.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-02-B04",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-02",
+        "uid": "2027-01-02-B04",
+        "section": "Bonus",
+        "code": "18.03",
+        "topicName": "Görsel sayma ve dikkat",
+        "subName": "Toplam yerine iki grup arasındaki farkı belirleme.",
+        "level": "Orta"
+      },
+      "title": "İki nokta farkı olan domino",
+      "level": "Orta",
+      "prompt": "Örnekte bir tarafta öbüründen iki nokta fazla var. Hangi domino taşında da iki tarafın nokta sayısı arasında tam iki fark bulunuyor?",
+      "img": "/daily/v3-r1/media/61fe5a42795f44a8167e8b9693c4fefcc816ee3ce61fe759331d12c28445ae91.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/918b4db8868f8e1f539b52778a75ee4080493c06bb4335221a410292f47157d9.svg",
+          "description": "Beş ve üç"
+        },
+        {
+          "img": "/daily/v3-r1/media/5ddf9f73013c9831c36fe84d3a1b6e479a6b559450617ed0d15a6c8c72851ae5.svg",
+          "description": "Beş ve dört"
+        },
+        {
+          "img": "/daily/v3-r1/media/ec04f1a5084c8ec4a562622835ca493cda4536e54037623de91d65b283bde082.svg",
+          "description": "Altı ve üç"
+        },
+        {
+          "img": "/daily/v3-r1/media/692e6fbe532a0f69dc5a0f3c84696669f0e65be527cce56bd14f0cc2c0da8348.svg",
+          "description": "Dört ve dört"
+        }
+      ],
+      "answer": 0,
+      "steps": [
+        "İki taraftaki noktaları ayrı say. Büyük sayıdan küçük sayıyı çıkar.",
+        "Beş ile üç arasında iki fark var."
+      ],
+      "solution": "Beş ile üç arasında iki fark var.",
+      "feedback": [
+        "Beş ile üç arasında iki fark var.",
+        "Beş ile dört arasında bir fark var.",
+        "Altı ile üç arasında üç fark var.",
+        "İki taraf eşit, fark sıfır."
+      ],
+      "sceneDescription": "Bir yarıda dört, diğerinde iki nokta.",
+      "hint": "İki taraftaki noktaları ayrı say. Büyük sayıdan küçük sayıyı çıkar.",
+      "audioText": {
+        "prompt": "Örnekte bir tarafta öbüründen iki nokta fazla var. Hangi domino taşında da iki tarafın nokta sayısı arasında tam iki fark bulunuyor?",
+        "solution": "Beş ile üç arasında iki fark var.",
+        "feedback0": "Beş ile üç arasında iki fark var.",
+        "feedback1": "Beş ile dört arasında bir fark var.",
+        "feedback2": "Altı ile üç arasında üç fark var.",
+        "feedback3": "İki taraf eşit, fark sıfır."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/b71b97bc02760e2e30a152bd6de8a81d8f87d350d51872f016835db05b5eebf3.mp3",
+        "solution": "/daily/v3-r1/media/84072d6c4176523640c5db7230080da23859142658ccaa080f94a54a65967af6.mp3",
+        "feedback0": "/daily/v3-r1/media/84072d6c4176523640c5db7230080da23859142658ccaa080f94a54a65967af6.mp3",
+        "feedback1": "/daily/v3-r1/media/87779195267c92d6aeac653375b6d2e1364c325fbe4987d2993ca2e7d8314d3c.mp3",
+        "feedback2": "/daily/v3-r1/media/1b718ac7bb017654d04cf9e5f54c486e81e162c5c614df096337b3c3835ee0c0.mp3",
+        "feedback3": "/daily/v3-r1/media/36651672f6101e3cf01052156f590c318e226b37c24b2216f8e7f2c2068db164.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-02-B05",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-02",
+        "uid": "2027-01-02-B05",
+        "section": "Bonus",
+        "code": "04.06",
+        "topicName": "Matrisler",
+        "subName": "İki ayrı hareket dizisini eş zamanlı izleme ve mekân-zaman kesişimini bulma.",
+        "level": "Zor"
+      },
+      "title": "İki robot aynı anda nerede?",
+      "level": "Zor",
+      "prompt": "Robotlar aynı anda kendi çizgili yolunda başlıyor. Her zilde bir kare ilerliyorlar; oklar yönü gösteriyor. Hangi kareye aynı zilde ulaşırlar?",
+      "img": "/daily/v3-r1/media/ca1c0ecc45bf0307463108795829334d3b0895d2df672ecec3621f117c6a8ac8.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/fb67ac7db5e001e5be0bef86c8bc73ef7e9dba69a41d5df2fc6ba22dae455046.svg",
+          "description": "Üçüncü sıra dördüncü sütun"
+        },
+        {
+          "img": "/daily/v3-r1/media/4b3b8ec2ca1dd163517042dea27977964886084167edc8032b92e879abf63dd5.svg",
+          "description": "Üçüncü sıra üçüncü sütun"
+        },
+        {
+          "img": "/daily/v3-r1/media/5770c326e5bcd96236a412fd1e1d27aca3e6b88cb98c9b751115720e0f81b9c4.svg",
+          "description": "İkinci sıra ikinci sütun"
+        },
+        {
+          "img": "/daily/v3-r1/media/328722712005d18dec1ac1809184d2e77c7f629da89f5d24f17976d0ef3989ff.svg",
+          "description": "İkinci sıra üçüncü sütun"
+        }
+      ],
+      "answer": 3,
+      "steps": [
+        "Her zil için iki robotun konumunu birlikte say. Aynı kareden farklı zamanlarda geçmek karşılaşma sayılmaz.",
+        "İlk zilde kırmızı ikinci sırada ikinci, mavi üçüncü sırada üçüncü karededir. İkinci zilde ikisi de ikinci sıra üçüncü kareye gelir."
+      ],
+      "solution": "İlk zilde kırmızı ikinci sırada ikinci, mavi üçüncü sırada üçüncü karededir. İkinci zilde ikisi de ikinci sıra üçüncü kareye gelir.",
+      "feedback": [
+        "Bu kare kırmızının son noktası; mavi burada bulunmaz.",
+        "Mavi birinci zilde, kırmızı üçüncü zilde bu kareye gelir; aynı zaman değil.",
+        "Buradan yalnız kırmızı geçer.",
+        "İlk zilde kırmızı ikinci sırada ikinci, mavi üçüncü sırada üçüncü karededir. İkinci zilde ikisi de ikinci sıra üçüncü kareye gelir."
+      ],
+      "sceneDescription": "Kırmızı yol: ikinci sıranın solundan iki kare sağa, sonra aşağı, sonra sağa. Mavi: dördüncü sıranın üçüncü karesinden üç kare yukarı, sonra sağa. İkisi de başlangıçtan iki adımda ikinci sıra üçüncü kareye gelir.",
+      "hint": "Her zil için iki robotun konumunu birlikte say. Aynı kareden farklı zamanlarda geçmek karşılaşma sayılmaz.",
+      "audioText": {
+        "prompt": "Robotlar aynı anda kendi çizgili yolunda başlıyor. Her zilde bir kare ilerliyorlar; oklar yönü gösteriyor. Hangi kareye aynı zilde ulaşırlar?",
+        "solution": "İlk zilde kırmızı ikinci sırada ikinci, mavi üçüncü sırada üçüncü karededir. İkinci zilde ikisi de ikinci sıra üçüncü kareye gelir.",
+        "feedback0": "Bu kare kırmızının son noktası; mavi burada bulunmaz.",
+        "feedback1": "Mavi birinci zilde, kırmızı üçüncü zilde bu kareye gelir; aynı zaman değil.",
+        "feedback2": "Buradan yalnız kırmızı geçer.",
+        "feedback3": "İlk zilde kırmızı ikinci sırada ikinci, mavi üçüncü sırada üçüncü karededir. İkinci zilde ikisi de ikinci sıra üçüncü kareye gelir."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/a2dc8bda84e37cb4f5148469fb656702bda62e7655aea97afb925d9548579113.mp3",
+        "solution": "/daily/v3-r1/media/2ad2e906d943f152efee6a977491b8113217e1d13fca4d6bc1fa7cc31e0eb036.mp3",
+        "feedback0": "/daily/v3-r1/media/8accaee174802e3fc6afc82d38ea733c8c725f4445e3bd16e625ccb8cfb771c7.mp3",
+        "feedback1": "/daily/v3-r1/media/23b4babad75c4fd9ac903b242e91694f20fa898c4336eb107e2f57b86741ee00.mp3",
+        "feedback2": "/daily/v3-r1/media/d5a396b333b7c78cab4f6890529b6bf4b659cdb2f09e7961df0dae64c50f4035.mp3",
+        "feedback3": "/daily/v3-r1/media/2ad2e906d943f152efee6a977491b8113217e1d13fca4d6bc1fa7cc31e0eb036.mp3"
+      }
+    }
+  ]
+}

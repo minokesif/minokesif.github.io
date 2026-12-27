@@ -1,0 +1,1336 @@
+{
+  "schema": 1,
+  "date": "2027-01-01",
+  "format": "v3-r1",
+  "voiceStatus": "emel-sample-approved",
+  "main": [
+    {
+      "id": "D-2027-01-01-A01",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-01",
+        "uid": "2027-01-01-A01",
+        "section": "Ana",
+        "code": "08.06",
+        "topicName": "Parça-bütün ilişkisi ve yapboz",
+        "subName": "Çizginin başlangıç ve bitişinin birleşmesini ayırt etme.",
+        "level": "Kolay"
+      },
+      "title": "Açık ve kapalı çizgiler",
+      "level": "Kolay",
+      "prompt": "Kapalı çizginin iki ucu birleşir. Hangi kartta tam iki kapalı ve bir açık çizgi var?",
+      "img": "/daily/v3-r1/media/78c357cd31b85abc8d610c5416db4acf20917c0ba7915d7ed3750fd815115af2.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/e647483c39b5eda5a2e23c2491a93d21ecb468ba591cc55dd3b1dce2752c59fd.svg",
+          "description": "Kapalı daire, açık dörtgen, kapalı üçgen"
+        },
+        {
+          "img": "/daily/v3-r1/media/cd8f043cdc32977524254450c1161c47e5cec3b99e4ecb057f78f9816db4dbd2.svg",
+          "description": "Açık daire, açık dörtgen, kapalı üçgen"
+        },
+        {
+          "img": "/daily/v3-r1/media/2ebf3834fdd039cd92412ed9f5d044fcac194003793278ceb34ff516fc5b6f10.svg",
+          "description": "Kapalı daire, kapalı dörtgen, kapalı üçgen"
+        },
+        {
+          "img": "/daily/v3-r1/media/36326fb6982df413b42188a09dbf9b83d1823a4e67fc8412d11e6743bea9faa7.svg",
+          "description": "Açık daire, açık dörtgen, açık üçgen"
+        }
+      ],
+      "answer": 0,
+      "steps": [
+        "Çizgilerde iki ucun arasında boşluk olup olmadığını kontrol et.",
+        "Daire ve üçgen kapalı; dörtgende açıklık var."
+      ],
+      "solution": "Daire ve üçgen kapalı; dörtgende açıklık var.",
+      "feedback": [
+        "Daire ve üçgen kapalı; dörtgende açıklık var.",
+        "Yalnız üçgen kapalı.",
+        "Üç çizgi de kapalı; açık çizgi yok.",
+        "Üç çizgi de açık."
+      ],
+      "sceneDescription": "Solda tam kapalı yuvarlak, sağda alt köşesinde boşluk olan açık dörtgen.",
+      "hint": "Çizgilerde iki ucun arasında boşluk olup olmadığını kontrol et.",
+      "audioText": {
+        "prompt": "Kapalı çizginin iki ucu birleşir. Hangi kartta tam iki kapalı ve bir açık çizgi var?",
+        "solution": "Daire ve üçgen kapalı; dörtgende açıklık var.",
+        "feedback0": "Daire ve üçgen kapalı; dörtgende açıklık var.",
+        "feedback1": "Yalnız üçgen kapalı.",
+        "feedback2": "Üç çizgi de kapalı; açık çizgi yok.",
+        "feedback3": "Üç çizgi de açık."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/bfae1a52f9d2cdc196e0bf7a3229024bcabd8677011c927c53aeb506c74db529.mp3",
+        "solution": "/daily/v3-r1/media/833b6b40a74f190879bf1bfce5f1e2e15a507e2b63038e13d7bb428c9d94a4a0.mp3",
+        "feedback0": "/daily/v3-r1/media/833b6b40a74f190879bf1bfce5f1e2e15a507e2b63038e13d7bb428c9d94a4a0.mp3",
+        "feedback1": "/daily/v3-r1/media/e1f0640fd324ca6b9fdbc2648cdd92582c6a3ae6a6f51de966ab842c07ff7d12.mp3",
+        "feedback2": "/daily/v3-r1/media/9df87302cb74d35c5f647115cf7f89a9a333ca530bed8677ea62ab2868b35e33.mp3",
+        "feedback3": "/daily/v3-r1/media/66bdab6a7a39dcc4360e7610d369795a827e7bc0df58dff7690e6a39a72d2cf1.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-01-A02",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-01",
+        "uid": "2027-01-01-A02",
+        "section": "Ana",
+        "code": "18.03",
+        "topicName": "Görsel sayma ve dikkat",
+        "subName": "İki farklı değişim değerini birleştirerek denk grup oluşturma.",
+        "level": "Orta"
+      },
+      "title": "MİNO’nun oyun jetonları",
+      "level": "Orta",
+      "prompt": "Sarı jeton iki mavi jeton, yeşil jeton üç mavi jeton değerinde. Bir yeşil ve bir sarı jetonla aynı değerdeki grup hangisi?",
+      "img": "/daily/v3-r1/media/974944573bbfc4fa01771c38e8abfa9de3a8bfd10136a4a1e20d8044ddd8607b.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/260aed902baa0dfc2077914bba75cd01424e6d8e927c3744118fc47fb57529eb.svg",
+          "description": "Bir yeşil, bir mavi"
+        },
+        {
+          "img": "/daily/v3-r1/media/8d3b1d75b67a80e2a9c82625c0b7b7becd9477a591928186cbc69c967ca84f00.svg",
+          "description": "Bir sarı, bir mavi"
+        },
+        {
+          "img": "/daily/v3-r1/media/984fb3355b4fedc8768b4aac75c5930889a3239b4f6c33f64fdd66d256e50613.svg",
+          "description": "İki sarı, bir mavi"
+        },
+        {
+          "img": "/daily/v3-r1/media/d6f710922b9bfd95f7156af2801868196fee6492962370bd393fe0a0695a1244.svg",
+          "description": "İki yeşil"
+        }
+      ],
+      "answer": 2,
+      "steps": [
+        "Önce alttaki iki jetonun kaç mavi jeton ettiğini bul.",
+        "İki sarı dört mavi eder. Bir mavi daha eklenince beş: üç artı ikiyle aynı."
+      ],
+      "solution": "İki sarı dört mavi eder. Bir mavi daha eklenince beş: üç artı ikiyle aynı.",
+      "feedback": [
+        "Üç artı bir dört eder.",
+        "İki artı bir üç eder.",
+        "İki sarı dört mavi eder. Bir mavi daha eklenince beş: üç artı ikiyle aynı.",
+        "Üç artı üç altı eder."
+      ],
+      "sceneDescription": "Sarı eşittir iki mavi. Yeşil eşittir üç mavi. Altta bir yeşil ve bir sarı.",
+      "hint": "Önce alttaki iki jetonun kaç mavi jeton ettiğini bul.",
+      "audioText": {
+        "prompt": "Sarı jeton iki mavi jeton, yeşil jeton üç mavi jeton değerinde. Bir yeşil ve bir sarı jetonla aynı değerdeki grup hangisi?",
+        "solution": "İki sarı dört mavi eder. Bir mavi daha eklenince beş: üç artı ikiyle aynı.",
+        "feedback0": "Üç artı bir dört eder.",
+        "feedback1": "İki artı bir üç eder.",
+        "feedback2": "İki sarı dört mavi eder. Bir mavi daha eklenince beş: üç artı ikiyle aynı.",
+        "feedback3": "Üç artı üç altı eder."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/809c1352e12e4b1c7fde556609827c4f2a2629bbc1c4ff3f09cdcb820f7cede0.mp3",
+        "solution": "/daily/v3-r1/media/6c8e9cafff5d211397d0a9cd8a3fe888de56e9fc9fa64492657ce68c7701d365.mp3",
+        "feedback0": "/daily/v3-r1/media/cf5a4c310a060d1e1edd6c32153964e6aa59a714d90ed95c1c7ae3a11c2f322d.mp3",
+        "feedback1": "/daily/v3-r1/media/7c3699d4de9c1f8446513204aa22a93aff0b4d6236a8e73159019d6ea717070c.mp3",
+        "feedback2": "/daily/v3-r1/media/6c8e9cafff5d211397d0a9cd8a3fe888de56e9fc9fa64492657ce68c7701d365.mp3",
+        "feedback3": "/daily/v3-r1/media/193dc6a92206d038f314c65d6e916807ace46a8a9a9cf854d2fb6569e2bbe8f3.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-01-A03",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-01",
+        "uid": "2027-01-01-A03",
+        "section": "Ana",
+        "code": "03.04",
+        "topicName": "Sınıflandırma ve farklı olanı bulma",
+        "subName": "Bir özelliğin üç farklı kümede görülme sıklığını karşılaştırma.",
+        "level": "Orta"
+      },
+      "title": "Üç oyun kutusundaki işaretler",
+      "level": "Orta",
+      "prompt": "Hangi işaret üç kutunun tam ikisinde bulunuyor, üçüncüsünde yok?",
+      "img": "/daily/v3-r1/media/d855a27cc524ecacc9227343f2f52068e5a1d16d1100e3ef89c535442091a026.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/07cc05cc0b4b13dd6eb84847789d1ef12c1c91151fea58932ea8d8fc8321cec6.svg",
+          "description": "Mor baklava"
+        },
+        {
+          "img": "/daily/v3-r1/media/8bdc951617a7816112eb4d5176fb8f742e32de07c64e1413f3206009d80241ee.svg",
+          "description": "Mavi daire"
+        },
+        {
+          "img": "/daily/v3-r1/media/f7a0bb71a538fca4bde2de9bafb72e942da9dc4c712de7482894bd5e9b2ef3f5.svg",
+          "description": "Kırmızı kare"
+        },
+        {
+          "img": "/daily/v3-r1/media/36ce51a43d13f16dca3397a37a92da5f28cc5b66414d28c15852b0310db70e3a.svg",
+          "description": "Yeşil üçgen"
+        }
+      ],
+      "answer": 3,
+      "steps": [
+        "Her işareti üç kutuda da ara. Göründüğü kutuları say.",
+        "Üçgen ilk iki kutuda var, son kutuda yok."
+      ],
+      "solution": "Üçgen ilk iki kutuda var, son kutuda yok.",
+      "feedback": [
+        "Baklava yalnız ikinci kutuda.",
+        "Daire üç kutuda da bulunuyor.",
+        "Kare yalnız ilk kutuda.",
+        "Üçgen ilk iki kutuda var, son kutuda yok."
+      ],
+      "sceneDescription": "İlk kutu daire, kare, üçgen; ikinci daire, üçgen, baklava; üçüncü daire, yıldız, kalp.",
+      "hint": "Her işareti üç kutuda da ara. Göründüğü kutuları say.",
+      "audioText": {
+        "prompt": "Hangi işaret üç kutunun tam ikisinde bulunuyor, üçüncüsünde yok?",
+        "solution": "Üçgen ilk iki kutuda var, son kutuda yok.",
+        "feedback0": "Baklava yalnız ikinci kutuda.",
+        "feedback1": "Daire üç kutuda da bulunuyor.",
+        "feedback2": "Kare yalnız ilk kutuda.",
+        "feedback3": "Üçgen ilk iki kutuda var, son kutuda yok."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/9ae0e6b00403ddc58ebe7e63825314a1caed3ab36789cfc44feb7694caf9c72f.mp3",
+        "solution": "/daily/v3-r1/media/aeff01371b6958dcc6247a55eb1c72beaf5ce7c51c7458bc2996dbf14d45434a.mp3",
+        "feedback0": "/daily/v3-r1/media/49b39eaa0ad56110960f67b85e01454a573ddf5f7e337eb88cdaf2f0e1775c13.mp3",
+        "feedback1": "/daily/v3-r1/media/b067fe4054b7244ace3a82dc89d6a9197e220be9f7090fbb2907dc87d80690ab.mp3",
+        "feedback2": "/daily/v3-r1/media/6178000b953d3f22487d95d458331a996a3c494e744b630ecf5cb5e84290ab1b.mp3",
+        "feedback3": "/daily/v3-r1/media/aeff01371b6958dcc6247a55eb1c72beaf5ce7c51c7458bc2996dbf14d45434a.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-01-A04",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-01",
+        "uid": "2027-01-01-A04",
+        "section": "Ana",
+        "code": "06.07",
+        "topicName": "Onaylı soru kodu 06.07",
+        "subName": "Karşılıklı köşeleri komşu köşelerden ayırt etme.",
+        "level": "Kolay"
+      },
+      "title": "Kış fotoğrafının yıldızlı köşeleri",
+      "level": "Kolay",
+      "prompt": "MİNO çerçevesinin karşılıklı iki köşesine yıldız takacak. Öteki iki köşe boş kalacak. Hangi çerçeve doğru?",
+      "img": "/daily/v3-r1/media/54d20009324a2305bbba9947344018b9819a0f8250cf4eb2cd8e5eb1dc1ad6c8.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/9c59cb6e56bdd9109a6d4614499386229cdbc1076455a6a39169130ea870ac23.svg",
+          "description": "İki üst köşe"
+        },
+        {
+          "img": "/daily/v3-r1/media/02e955f34cc441898a7f8bb0ea21defe2c20e1671678893bad29803d6f2cfabe.svg",
+          "description": "Sol üst ve sağ alt"
+        },
+        {
+          "img": "/daily/v3-r1/media/35bf396afbf79ab1d2e79aa002f52094220c9d1bbd0a740647cfaba566f37b49.svg",
+          "description": "İki sağ köşe"
+        },
+        {
+          "img": "/daily/v3-r1/media/77e34014ab21df9acfaeb6ea87941c4e6688bf781ecff9e3f48c26a25acd76c8.svg",
+          "description": "Sol üst, sol alt ve sağ alt"
+        }
+      ],
+      "answer": 1,
+      "steps": [
+        "İki yıldız arasında çapraz bir çizgi düşün.",
+        "İki yıldız çapraz olarak karşı karşıya. Öteki iki köşe boş."
+      ],
+      "solution": "İki yıldız çapraz olarak karşı karşıya. Öteki iki köşe boş.",
+      "feedback": [
+        "İki yıldız aynı kenarın üzerinde.",
+        "İki yıldız çapraz olarak karşı karşıya. Öteki iki köşe boş.",
+        "İki yıldız sağ kenarda yan yana.",
+        "Tam iki yıldız yerine üç yıldız takılmış."
+      ],
+      "sceneDescription": "Dikdörtgende sol üst ve sağ alt köşe kesikli çapraz çizgiyle gösterilmiş.",
+      "hint": "İki yıldız arasında çapraz bir çizgi düşün.",
+      "audioText": {
+        "prompt": "MİNO çerçevesinin karşılıklı iki köşesine yıldız takacak. Öteki iki köşe boş kalacak. Hangi çerçeve doğru?",
+        "solution": "İki yıldız çapraz olarak karşı karşıya. Öteki iki köşe boş.",
+        "feedback0": "İki yıldız aynı kenarın üzerinde.",
+        "feedback1": "İki yıldız çapraz olarak karşı karşıya. Öteki iki köşe boş.",
+        "feedback2": "İki yıldız sağ kenarda yan yana.",
+        "feedback3": "Tam iki yıldız yerine üç yıldız takılmış."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/c8d7b17f55e7f0b19bc1e510a384122796c0c0d269f83580a5efe00cc090ab17.mp3",
+        "solution": "/daily/v3-r1/media/bf6379420128e7a1d9e51ed7313114f21eb243fbbd1483c565e652fbdcdaa7cf.mp3",
+        "feedback0": "/daily/v3-r1/media/c24ff4268d716989c4237155651d0440c6437cf3ea2516689ceff900f4a92184.mp3",
+        "feedback1": "/daily/v3-r1/media/bf6379420128e7a1d9e51ed7313114f21eb243fbbd1483c565e652fbdcdaa7cf.mp3",
+        "feedback2": "/daily/v3-r1/media/e1141f0d0961a2e6a3f5f6be444011a75f9e7db6b179c8b1d661e583bc123a39.mp3",
+        "feedback3": "/daily/v3-r1/media/9b38b13a0202a344b56e9b44b91a2d0934370e6166ece56a4268d57ab491f87c.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-01-A05",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-01",
+        "uid": "2027-01-01-A05",
+        "section": "Ana",
+        "code": "04.06",
+        "topicName": "Matrisler",
+        "subName": "Sırası değiştiğinde sonucu değişen iki işlemi art arda uygulama.",
+        "level": "Zor"
+      },
+      "title": "İki düğmenin gizli sırası",
+      "level": "Zor",
+      "prompt": "Kırmızı düğme ilk kartı sona taşır. Mavi düğme ortadaki iki kartın yerini değiştirir. Alttaki başlangıçtan hedefe ulaşmak için hangi iki düğmeye sırayla basmalıyız?",
+      "img": "/daily/v3-r1/media/b834e191698b086d8d4c5282dfa862ea2b6f7d9e3bf8c182cd7d8a555b7dec20.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/69d4bc33b28a244abae8f40080f174f94d3591dff4e59186ffaacaa51ace7c8e.svg",
+          "description": "Kırmızı sonra mavi"
+        },
+        {
+          "img": "/daily/v3-r1/media/8d7c64a67b0398cf0b84ef0e01adaa53cc65dc13fd027dfa85631b68e878890f.svg",
+          "description": "Mavi sonra kırmızı"
+        },
+        {
+          "img": "/daily/v3-r1/media/1e88b0d87549d5bfab51b10b29fd973a9e8ccde4bf5124f7b56b698f96b3bc38.svg",
+          "description": "İki kez kırmızı"
+        },
+        {
+          "img": "/daily/v3-r1/media/f220707d783d1a5076d4af98823ebe4976270b5a81124563c08a6dfc7b1f8039.svg",
+          "description": "İki kez mavi"
+        }
+      ],
+      "answer": 0,
+      "steps": [
+        "Her düğmeye basınca yeni sırayı düşün; ikinci düğme yeni sırada çalışır.",
+        "İlk kart sona gidince kare, üçgen, baklava, daire olur. Ortadaki iki kartı değiştirince hedef oluşur."
+      ],
+      "solution": "İlk kart sona gidince kare, üçgen, baklava, daire olur. Ortadaki iki kartı değiştirince hedef oluşur.",
+      "feedback": [
+        "İlk kart sona gidince kare, üçgen, baklava, daire olur. Ortadaki iki kartı değiştirince hedef oluşur.",
+        "Mavi ile başlarsan sıra daire, üçgen, kare, baklava olur; sonra üçgen, kare, baklava, daire çıkar.",
+        "İki kez ilk kartı sona taşıyınca üçgen, baklava, daire, kare olur.",
+        "Ortadaki kartları iki kez değiştirince ilk sıra geri gelir."
+      ],
+      "sceneDescription": "Üst örnek kırmızı: daire kare üçgen baklava, sonra kare üçgen baklava daire. Mavi: daire üçgen kare baklava. Hedef: kare baklava üçgen daire.",
+      "hint": "Her düğmeye basınca yeni sırayı düşün; ikinci düğme yeni sırada çalışır.",
+      "audioText": {
+        "prompt": "Kırmızı düğme ilk kartı sona taşır. Mavi düğme ortadaki iki kartın yerini değiştirir. Alttaki başlangıçtan hedefe ulaşmak için hangi iki düğmeye sırayla basmalıyız?",
+        "solution": "İlk kart sona gidince kare, üçgen, baklava, daire olur. Ortadaki iki kartı değiştirince hedef oluşur.",
+        "feedback0": "İlk kart sona gidince kare, üçgen, baklava, daire olur. Ortadaki iki kartı değiştirince hedef oluşur.",
+        "feedback1": "Mavi ile başlarsan sıra daire, üçgen, kare, baklava olur; sonra üçgen, kare, baklava, daire çıkar.",
+        "feedback2": "İki kez ilk kartı sona taşıyınca üçgen, baklava, daire, kare olur.",
+        "feedback3": "Ortadaki kartları iki kez değiştirince ilk sıra geri gelir."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/2403daceedcff3fa4c2c424a124805856da14d46fa933ab83a1c3682a6e33a37.mp3",
+        "solution": "/daily/v3-r1/media/578d84c18cbd23aaeef7f018c3a31a9664f0eeb55448a6654a18534cdf919516.mp3",
+        "feedback0": "/daily/v3-r1/media/578d84c18cbd23aaeef7f018c3a31a9664f0eeb55448a6654a18534cdf919516.mp3",
+        "feedback1": "/daily/v3-r1/media/1a92c050882322c13a71c50d37347862061cc014a076b83c60d185b63070c736.mp3",
+        "feedback2": "/daily/v3-r1/media/693b7f49ade333845b23054ff7ab2b324a16c559c761adcd61889c3ea89f13b2.mp3",
+        "feedback3": "/daily/v3-r1/media/a3fe54e05767b9a9f3418f4cbdcc65dc772649192cdb90163df3b4322e4833f0.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-01-A06",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-01",
+        "uid": "2027-01-01-A06",
+        "section": "Ana",
+        "code": "04.06",
+        "topicName": "Matrisler",
+        "subName": "Öğenin özelliğinden bağımsız olarak sırasına bağlı seçim yapma.",
+        "level": "Orta"
+      },
+      "title": "Sırayla çalışan top ayırıcı",
+      "level": "Orta",
+      "prompt": "Makine ilk topu tutar, ikincisini geçirir. Sonra yine birini tutup birini geçirir. Alttaki altı toptan hangileri soldan sağa çıkar?",
+      "img": "/daily/v3-r1/media/6254c99130706c07e76777d724324ee536edd52788cee81c0e8c397a2aba54bc.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/59eefefabe8712bc25e012974ab9aa2a95c54bc523ea968448fa08b8e62c81d6.svg",
+          "description": "Mavi, sarı, pembe"
+        },
+        {
+          "img": "/daily/v3-r1/media/558dc78543a88cdd141e58846cf4f53e9ee80fb81782fce109c28bf9c4b76b69.svg",
+          "description": "Kırmızı, sarı, mor"
+        },
+        {
+          "img": "/daily/v3-r1/media/fc1f24392fb172b33e122afb783dfa28e9b3e6ed2ee27ce8b1628eb15c77b2e0.svg",
+          "description": "Mavi, yeşil, pembe"
+        },
+        {
+          "img": "/daily/v3-r1/media/38a4cfc47cad1a7f824054522f3bd3ea6f33c9dec112907a60fad96d75ce3c7a.svg",
+          "description": "Kırmızı, mavi, sarı"
+        }
+      ],
+      "answer": 2,
+      "steps": [
+        "Birini geç, birini seç. İkinci, dördüncü ve altıncı yerlere bak.",
+        "İkinci mavi, dördüncü yeşil, altıncı pembe geçer."
+      ],
+      "solution": "İkinci mavi, dördüncü yeşil, altıncı pembe geçer.",
+      "feedback": [
+        "Sarı üçüncü top tutulmalı; dördüncü yeşil çıkmalı.",
+        "Bunlar makinenin tuttuğu birinci, üçüncü ve beşinci toplar.",
+        "İkinci mavi, dördüncü yeşil, altıncı pembe geçer.",
+        "İlk üç topun hepsi geçmiyor."
+      ],
+      "sceneDescription": "Örnekte birinci ve üçüncü top tutulur, ikinci ve dördüncü çıkar. Altta altı top kırmızı, mavi, sarı, yeşil, mor, pembe.",
+      "hint": "Birini geç, birini seç. İkinci, dördüncü ve altıncı yerlere bak.",
+      "audioText": {
+        "prompt": "Makine ilk topu tutar, ikincisini geçirir. Sonra yine birini tutup birini geçirir. Alttaki altı toptan hangileri soldan sağa çıkar?",
+        "solution": "İkinci mavi, dördüncü yeşil, altıncı pembe geçer.",
+        "feedback0": "Sarı üçüncü top tutulmalı; dördüncü yeşil çıkmalı.",
+        "feedback1": "Bunlar makinenin tuttuğu birinci, üçüncü ve beşinci toplar.",
+        "feedback2": "İkinci mavi, dördüncü yeşil, altıncı pembe geçer.",
+        "feedback3": "İlk üç topun hepsi geçmiyor."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/08b104011562f03e078a808318cac8a69122004469c599b3c9700ea849394be1.mp3",
+        "solution": "/daily/v3-r1/media/0157ddf52ef514ad1d90d08b613a444437d891399c3bfff810f945c727a182a7.mp3",
+        "feedback0": "/daily/v3-r1/media/0f370d81dd2568035603cb0fc1341eaa070740a78ed11b91e8c5343cbb78e522.mp3",
+        "feedback1": "/daily/v3-r1/media/29b5c9e8db2d1a95c132dcc0bbaf17fdef2f0866751c1d7f814d58c1515c4abb.mp3",
+        "feedback2": "/daily/v3-r1/media/0157ddf52ef514ad1d90d08b613a444437d891399c3bfff810f945c727a182a7.mp3",
+        "feedback3": "/daily/v3-r1/media/0fe139626ef6d0c9495cfa4532a266bc0618f83b3185cbb24d5b97915b432bab.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-01-A07",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-01",
+        "uid": "2027-01-01-A07",
+        "section": "Ana",
+        "code": "18.03",
+        "topicName": "Görsel sayma ve dikkat",
+        "subName": "Aynı sayıda parçadan oluşan şekillerin dış çevresini karşılaştırma.",
+        "level": "Orta"
+      },
+      "title": "Buz parkurunun dış kenarları",
+      "level": "Orta",
+      "prompt": "Örnekte iki kareyi çevreleyen altı kısa dış kenar var. Hangi beş kareli şeklin dış çevresinde tam on kısa kenar var? İç çizgileri sayma.",
+      "img": "/daily/v3-r1/media/c0de0d768a8a597ad04734a72f496dc8611b24d7e02fd6d9486f151b73bf449b.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/77fa263a783a255b23f372777b5d244124c23a08e4ad57c4cf0c2339e08b11c1.svg",
+          "description": "Beş kare düz sıra"
+        },
+        {
+          "img": "/daily/v3-r1/media/0e09b191077138ba8618d6003218263be7ab9645480175e888f350ab2f7bce97.svg",
+          "description": "Dört kare blok, sağ altta bir ek kare"
+        },
+        {
+          "img": "/daily/v3-r1/media/c70b26adaf969f1bf47282007c62a57b855a81e0dd4da1ea0135d713635dcb4b.svg",
+          "description": "Artı şeklinde beş kare"
+        },
+        {
+          "img": "/daily/v3-r1/media/4528d0a086b4d69a2e725b7ffd68a70c897a5ae9a6e7d160f2e14de4fb14c221.svg",
+          "description": "Basamak şeklinde beş kare"
+        }
+      ],
+      "answer": 1,
+      "steps": [
+        "Yalnız kalın dış çizgiyi izle. Köşeden köşeye her küçük çizgiyi say.",
+        "Bu şeklin dış çevresinde on birim kenar var; bitişik kenarlar içeride kalıyor."
+      ],
+      "solution": "Bu şeklin dış çevresinde on birim kenar var; bitişik kenarlar içeride kalıyor.",
+      "feedback": [
+        "Üstte beş, altta beş, iki uçta birer kenar: on iki.",
+        "Bu şeklin dış çevresinde on birim kenar var; bitişik kenarlar içeride kalıyor.",
+        "Artı biçiminde dış çevrede on iki kısa kenar var.",
+        "Basamak biçiminin dış çevresi on iki birim."
+      ],
+      "sceneDescription": "Yan yana iki kare. Dış çerçeve altı eş kısa kenardan oluşur.",
+      "hint": "Yalnız kalın dış çizgiyi izle. Köşeden köşeye her küçük çizgiyi say.",
+      "audioText": {
+        "prompt": "Örnekte iki kareyi çevreleyen altı kısa dış kenar var. Hangi beş kareli şeklin dış çevresinde tam on kısa kenar var? İç çizgileri sayma.",
+        "solution": "Bu şeklin dış çevresinde on birim kenar var; bitişik kenarlar içeride kalıyor.",
+        "feedback0": "Üstte beş, altta beş, iki uçta birer kenar: on iki.",
+        "feedback1": "Bu şeklin dış çevresinde on birim kenar var; bitişik kenarlar içeride kalıyor.",
+        "feedback2": "Artı biçiminde dış çevrede on iki kısa kenar var.",
+        "feedback3": "Basamak biçiminin dış çevresi on iki birim."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/be91d2cdb292a0b8ebad5103e64c491a7e7a036653dcb6311d2741171d0d7776.mp3",
+        "solution": "/daily/v3-r1/media/4a285b1613a85bf6b4dfb8221467ecb98dad5341c5ff50ba949194c2ea7e5004.mp3",
+        "feedback0": "/daily/v3-r1/media/4ed4ee877c09896fb5a73326016d98773beb8ea98374b84d1f6c2a3f528e4b72.mp3",
+        "feedback1": "/daily/v3-r1/media/4a285b1613a85bf6b4dfb8221467ecb98dad5341c5ff50ba949194c2ea7e5004.mp3",
+        "feedback2": "/daily/v3-r1/media/8813af5f40c5c2e096efdbbf807dc0e776ee4f351e837755d2924bf0215f91d8.mp3",
+        "feedback3": "/daily/v3-r1/media/ec65e59497892cb3456211e5b3ce810faccde3ddebe2be8795e273ef3414241e.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-01-A08",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-01",
+        "uid": "2027-01-01-A08",
+        "section": "Ana",
+        "code": "05.05",
+        "topicName": "Onaylı soru kodu 05.14",
+        "subName": "Bir görselin ölçüsünü ve konumsal renk düzenini aynı anda koruma.",
+        "level": "Orta"
+      },
+      "title": "Kare resim iki kat büyüyor",
+      "level": "Orta",
+      "prompt": "Küçük resimdeki her renkli kare, dört küçük karelik bir blok olacak. Renklerin yeri değişmeyecek. Büyüyen resim hangisi?",
+      "img": "/daily/v3-r1/media/7d427daf8986e67e2d06e97039045db534e926954b36ed4a0f71a09f2d22b2a8.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/18bf731cff5871e2595abc6c2d43d434afa59164fd84f9099da42bb90a18d25b.svg",
+          "description": "Doğru blokların sağ üstündeki bir küçük kare sarı"
+        },
+        {
+          "img": "/daily/v3-r1/media/4a25d3b0bdcd087968aa13bd292d8af253fbf95437e54746c23d782eb6b383ab.svg",
+          "description": "Kırmızı mavi sarı yeşil küçük desen dört kez yineleniyor"
+        },
+        {
+          "img": "/daily/v3-r1/media/88fc8b5b393c6faa5a9df474c4c7351b93a15f58d886a28e4b89f072af25dd2f.svg",
+          "description": "Üstte kırmızı ve mavi bloklar, altta yeşil ve sarı bloklar"
+        },
+        {
+          "img": "/daily/v3-r1/media/1e1805d119b16c522ee1a0bae733f8c9475378109731dbd8f1639fbb48bcf151.svg",
+          "description": "Sol üst dört kırmızı, sağ üst dört mavi, sol alt dört sarı, sağ alt dört yeşil"
+        }
+      ],
+      "answer": 3,
+      "steps": [
+        "Her büyük renkli kareyi iki sıra ve iki sütundaki dört küçük kare olarak düşün.",
+        "Dört rengin her biri dört küçük karelik blok oluşturdu. Konumları doğru."
+      ],
+      "solution": "Dört rengin her biri dört küçük karelik blok oluşturdu. Konumları doğru.",
+      "feedback": [
+        "Mavi blokta sarı bir kare var; bütün dört kare mavi olmalı.",
+        "Küçük desen tekrar edilmiş; tek tek kareler büyümemiş.",
+        "Alt sıradaki sarı ve yeşil yer değiştirmiş.",
+        "Dört rengin her biri dört küçük karelik blok oluşturdu. Konumları doğru."
+      ],
+      "sceneDescription": "Solda üst sıra kırmızı, mavi; alt sıra sarı, yeşil. Sağda boş 4x4 karelik alan.",
+      "hint": "Her büyük renkli kareyi iki sıra ve iki sütundaki dört küçük kare olarak düşün.",
+      "audioText": {
+        "prompt": "Küçük resimdeki her renkli kare, dört küçük karelik bir blok olacak. Renklerin yeri değişmeyecek. Büyüyen resim hangisi?",
+        "solution": "Dört rengin her biri dört küçük karelik blok oluşturdu. Konumları doğru.",
+        "feedback0": "Mavi blokta sarı bir kare var; bütün dört kare mavi olmalı.",
+        "feedback1": "Küçük desen tekrar edilmiş; tek tek kareler büyümemiş.",
+        "feedback2": "Alt sıradaki sarı ve yeşil yer değiştirmiş.",
+        "feedback3": "Dört rengin her biri dört küçük karelik blok oluşturdu. Konumları doğru."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/dd1eb0c70cc0ab0d79895068ecd75cfd8f30f3cb81f61bf1edbfb3a12238474d.mp3",
+        "solution": "/daily/v3-r1/media/39819c711f93f7c6b3cf3d34b280b13845a79e25c83c103dbaf1e5da88b944d9.mp3",
+        "feedback0": "/daily/v3-r1/media/52d279427ee3626a2b0dd975d6405462973277ebf6da742c869aa7c045526d9f.mp3",
+        "feedback1": "/daily/v3-r1/media/a0a2539f51a41f54f430d52f42146e626a2448a9ff08e3375eceb8636ee059d5.mp3",
+        "feedback2": "/daily/v3-r1/media/ccc6d4237dae3ed898eb25a1129cf6b4ee436439d3c891b8b71b4e3cffce1f32.mp3",
+        "feedback3": "/daily/v3-r1/media/39819c711f93f7c6b3cf3d34b280b13845a79e25c83c103dbaf1e5da88b944d9.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-01-A09",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-01",
+        "uid": "2027-01-01-A09",
+        "section": "Ana",
+        "code": "21.02",
+        "topicName": "Görsel ve işitsel hafıza",
+        "subName": "İki nesnenin aynı bağlam içinde kısa süreli görsel bellekte tutulması.",
+        "level": "Orta"
+      },
+      "title": "Kızaklardaki oyuncakları hatırla",
+      "level": "Orta",
+      "prompt": "Mavi kızakta hangi iki oyuncak vardı?",
+      "img": "/daily/v3-r1/media/50be835ab16a849d711eb592aa089b2ced8a911846f06502780c8ff50201deb7.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/0dfacf426b46c148aebd3d046b0c8d4d568e6f22c4a2ea99b620f9d65b7c6ed5.svg",
+          "description": "Top ve roket"
+        },
+        {
+          "img": "/daily/v3-r1/media/3bcea5c7f57f8a6e898afe8ab1410ec0c4a8078883aa185909e8a1e48ac17b06.svg",
+          "description": "Davul ve ayı"
+        },
+        {
+          "img": "/daily/v3-r1/media/c36688a2c50a6ba141d82d53f290f249496487481e18b8778e5795ce73c27749.svg",
+          "description": "Roket ve ayı"
+        },
+        {
+          "img": "/daily/v3-r1/media/7a36defe1501ec6375a8ac6ba7a5e0ac1babd68f84d66bd0ecb57981bee12fb5.svg",
+          "description": "Roket ve yelkenli"
+        }
+      ],
+      "answer": 2,
+      "steps": [
+        "Mavi kızağın üzerindeki iki oyuncağın biçimini gözünde canlandır.",
+        "Mavi kızakta roket ve oyuncak ayı vardı."
+      ],
+      "solution": "Mavi kızakta roket ve oyuncak ayı vardı.",
+      "feedback": [
+        "Top ile roket mor kızaktaydı.",
+        "Davul ile ayı kırmızı kızaktaydı.",
+        "Mavi kızakta roket ve oyuncak ayı vardı.",
+        "Yelkenli yeşil kızaktaydı."
+      ],
+      "sceneDescription": "Kırmızı kızakta davul ve ayı, mor kızakta top ve roket, yeşilde yelkenli ve davul, mavide roket ve ayı.",
+      "hint": "Mavi kızağın üzerindeki iki oyuncağın biçimini gözünde canlandır.",
+      "memory": {
+        "seconds": 8,
+        "hiddenImg": "/daily/v3-r1/media/7fb53e2691165644924ca9fe314fe5386e4e7d7895c325ebe81fd70088a4e33e.svg",
+        "studyPrompt": "Dört kızağa ve her kızakta bulunan iki oyuncağa dikkatle bak.",
+        "studyAudio": "/daily/v3-r1/media/88bcf045cbdb3e36db7f3b35dc3e540c9bcd8ffc02c3efba937d9917d68bccd4.mp3"
+      },
+      "audioText": {
+        "prompt": "Mavi kızakta hangi iki oyuncak vardı?",
+        "solution": "Mavi kızakta roket ve oyuncak ayı vardı.",
+        "feedback0": "Top ile roket mor kızaktaydı.",
+        "feedback1": "Davul ile ayı kırmızı kızaktaydı.",
+        "feedback2": "Mavi kızakta roket ve oyuncak ayı vardı.",
+        "feedback3": "Yelkenli yeşil kızaktaydı."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/2413f28fe8b6a31c61cce8df7a8fc39aa6f03ccd1da1b7f5c492bcc1ce14b104.mp3",
+        "solution": "/daily/v3-r1/media/43b1dd912c824e7c7bda5edae86093881d45e599905f7f25c45413cfd9344946.mp3",
+        "feedback0": "/daily/v3-r1/media/a084c306367641ec0908f67e0b225b5cf3c0b8d748177357b799e9d6506e9204.mp3",
+        "feedback1": "/daily/v3-r1/media/14fda494c46d33b2f53ca2a7b304ae44bf586000592847132b9064da22200bef.mp3",
+        "feedback2": "/daily/v3-r1/media/43b1dd912c824e7c7bda5edae86093881d45e599905f7f25c45413cfd9344946.mp3",
+        "feedback3": "/daily/v3-r1/media/0330a474f9b0596ed7349be36beb9960e3a69d3bb733f69440b4d2d2ecc7fd39.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-01-A10",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-01",
+        "uid": "2027-01-01-A10",
+        "section": "Ana",
+        "code": "03.04",
+        "topicName": "Sınıflandırma ve farklı olanı bulma",
+        "subName": "Kısıtlı kombinasyonları sistemli biçimde sayma; her geçerli eşleşmeyi bir kez sayma.",
+        "level": "Zor"
+      },
+      "title": "Berelerle atkı takımları",
+      "level": "Zor",
+      "prompt": "Bir takımda bir bere ve bir atkı olacak. Bere ile atkının renkleri farklı olmalı. Resimdeki bere ve atkılarla kaç farklı takım oluşturabiliriz?",
+      "img": "/daily/v3-r1/media/eae03be36ce2cd1effe5bfd0aa6fa9db3b6287e2611a307df334581c06f9e3da.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/b8a65738330c5c8f031a17112ecbe49eb58da35257992a52ba01610852f89ee7.svg",
+          "description": "Dört takım"
+        },
+        {
+          "img": "/daily/v3-r1/media/6e88a854826d8d14aa45fc8e362f70cdecb09e4631efef4d4d068aacd0b42c3c.svg",
+          "description": "Üç takım"
+        },
+        {
+          "img": "/daily/v3-r1/media/e9b9aa5839fe64466a666375deb0d50e7da7942d3b7a9e8783bb13f2cc8a3b96.svg",
+          "description": "Beş takım"
+        },
+        {
+          "img": "/daily/v3-r1/media/bf853e3fa4872093fbd58ee8b231ade0696bf87b7d1d80e912f655a1e59c0f95.svg",
+          "description": "Altı takım"
+        }
+      ],
+      "answer": 0,
+      "steps": [
+        "Her bereyi sırayla seç. O bereyle aynı renkteki atkıyı dışarıda bırak.",
+        "Kırmızı bere: mavi ve sarı atkı. Mavi bere: kırmızı ve sarı atkı. İki artı iki, dört farklı takım."
+      ],
+      "solution": "Kırmızı bere: mavi ve sarı atkı. Mavi bere: kırmızı ve sarı atkı. İki artı iki, dört farklı takım.",
+      "feedback": [
+        "Kırmızı bere: mavi ve sarı atkı. Mavi bere: kırmızı ve sarı atkı. İki artı iki, dört farklı takım.",
+        "Bir bereyle kurulabilecek takımlardan biri eksik sayılmış.",
+        "Aynı renkli iki takımdan biri yanlışlıkla sayılmış.",
+        "Bütün eşleşmeler altı eder, fakat kırmızı-kırmızı ve mavi-mavi yasak."
+      ],
+      "sceneDescription": "Kırmızı ve mavi bere; kırmızı, mavi ve sarı atkı. Kırmızı bere sarı atkı örneği doğru; mavi bere mavi atkı yanlış.",
+      "hint": "Her bereyi sırayla seç. O bereyle aynı renkteki atkıyı dışarıda bırak.",
+      "audioText": {
+        "prompt": "Bir takımda bir bere ve bir atkı olacak. Bere ile atkının renkleri farklı olmalı. Resimdeki bere ve atkılarla kaç farklı takım oluşturabiliriz?",
+        "solution": "Kırmızı bere: mavi ve sarı atkı. Mavi bere: kırmızı ve sarı atkı. İki artı iki, dört farklı takım.",
+        "feedback0": "Kırmızı bere: mavi ve sarı atkı. Mavi bere: kırmızı ve sarı atkı. İki artı iki, dört farklı takım.",
+        "feedback1": "Bir bereyle kurulabilecek takımlardan biri eksik sayılmış.",
+        "feedback2": "Aynı renkli iki takımdan biri yanlışlıkla sayılmış.",
+        "feedback3": "Bütün eşleşmeler altı eder, fakat kırmızı-kırmızı ve mavi-mavi yasak."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/aa8581391824d5163284cf6a7b6422642260fff226602acf827a09adda27a2d0.mp3",
+        "solution": "/daily/v3-r1/media/393c0d325cc9ac60d0cf9d95a840d97575af22cb96f5ba924845c3e1fc4c124c.mp3",
+        "feedback0": "/daily/v3-r1/media/393c0d325cc9ac60d0cf9d95a840d97575af22cb96f5ba924845c3e1fc4c124c.mp3",
+        "feedback1": "/daily/v3-r1/media/867344c01919b098ad81e55a7531c84ebf3b7e0b77fc8660b8dd52d3a396b3d5.mp3",
+        "feedback2": "/daily/v3-r1/media/a5377585b5b1df0fed677e3dbe4bf02f1675503084cc64ce574671cbf795335e.mp3",
+        "feedback3": "/daily/v3-r1/media/de50a3cd9e06db9a57524a39924428bdd6b5ef7d741f8b83699937513e8f9ab0.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-01-A11",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-01",
+        "uid": "2027-01-01-A11",
+        "section": "Ana",
+        "code": "05.05",
+        "topicName": "Onaylı soru kodu 05.14",
+        "subName": "Görsel eş uzaklık ve paralellik ilişkisini yön değişiminden bağımsız tanıma.",
+        "level": "Orta"
+      },
+      "title": "Kar parkurunun iki kenarı",
+      "level": "Orta",
+      "prompt": "Örnekte yolun iki kenarı arasındaki açıklık baştan sona aynı. Hangi yolun kenarları da birbirine yaklaşmadan ya da uzaklaşmadan ilerliyor?",
+      "img": "/daily/v3-r1/media/083a522d98f9d19122a9fac4ac41f4b82feb863d3310dfe445a359c0d06de791.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/468c2fbec250bb0161d033fbed1a2df090ec4d4055682716e09b6747b3aede73.svg",
+          "description": "Kavisleri birbirinden uzaklaşan iki kenar"
+        },
+        {
+          "img": "/daily/v3-r1/media/74fcfee7b00f1eea8a93bcd1d9734368f7a308f262393aaed944e9a88c492ced.svg",
+          "description": "Sağa doğru açılan iki düz kenar"
+        },
+        {
+          "img": "/daily/v3-r1/media/0cca41f5e3bbd4849df4b3bc9928a97fed10e998133972eeaad833f11581bf77.svg",
+          "description": "Sağa doğru daralan iki düz kenar"
+        },
+        {
+          "img": "/daily/v3-r1/media/811b12f1e2d0b7be569ae1422c821e1bc201526b02afea4fe86b2ccaaf30af5f.svg",
+          "description": "Sağa doğru birlikte aşağı eğilen iki düz kenar"
+        }
+      ],
+      "answer": 3,
+      "steps": [
+        "Yolun başında ve sonunda iki çizgi arasındaki açıklığı karşılaştır.",
+        "İki düz kenar aynı eğime sahip; aralarındaki uzaklık değişmiyor."
+      ],
+      "solution": "İki düz kenar aynı eğime sahip; aralarındaki uzaklık değişmiyor.",
+      "feedback": [
+        "Kavislerin aralarındaki açıklığı değişiyor.",
+        "Çizgiler sağa doğru birbirinden uzaklaşıyor.",
+        "Çizgiler sağa doğru birbirine yaklaşıyor.",
+        "İki düz kenar aynı eğime sahip; aralarındaki uzaklık değişmiyor."
+      ],
+      "sceneDescription": "İki yatay çizgi arasında iki eş uzunluklu çift yönlü ölçü oku.",
+      "hint": "Yolun başında ve sonunda iki çizgi arasındaki açıklığı karşılaştır.",
+      "audioText": {
+        "prompt": "Örnekte yolun iki kenarı arasındaki açıklık baştan sona aynı. Hangi yolun kenarları da birbirine yaklaşmadan ya da uzaklaşmadan ilerliyor?",
+        "solution": "İki düz kenar aynı eğime sahip; aralarındaki uzaklık değişmiyor.",
+        "feedback0": "Kavislerin aralarındaki açıklığı değişiyor.",
+        "feedback1": "Çizgiler sağa doğru birbirinden uzaklaşıyor.",
+        "feedback2": "Çizgiler sağa doğru birbirine yaklaşıyor.",
+        "feedback3": "İki düz kenar aynı eğime sahip; aralarındaki uzaklık değişmiyor."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/c4a9b2e510e81da519d55fcb3cb157d5a630caecb4175ba94e69515272bbf96c.mp3",
+        "solution": "/daily/v3-r1/media/ac71e633da268f41fdcb34e7fb003237954c42e0ef4c62eb61f1408b9e9b756f.mp3",
+        "feedback0": "/daily/v3-r1/media/2a081ac0bd0376f681b3098a5029f17430831357dce8a2c7646eb64efd19f19e.mp3",
+        "feedback1": "/daily/v3-r1/media/f14c5eec399050997e7a84c5589efb759447ec54ae087038055f38bb7c306e4a.mp3",
+        "feedback2": "/daily/v3-r1/media/da68b618739bb7d8fa27960f6d403cdd4d6ec5b1112f78940aabe9d22174349a.mp3",
+        "feedback3": "/daily/v3-r1/media/ac71e633da268f41fdcb34e7fb003237954c42e0ef4c62eb61f1408b9e9b756f.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-01-A12",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-01",
+        "uid": "2027-01-01-A12",
+        "section": "Ana",
+        "code": "05.05",
+        "topicName": "Onaylı soru kodu 05.14",
+        "subName": "Sabit uzunluktaki bir parçanın her yönde erişebildiği uzaklığı karşılaştırma.",
+        "level": "Orta"
+      },
+      "title": "Karlı meydandaki gergin ip",
+      "level": "Orta",
+      "prompt": "İpin bir ucu ortadaki noktaya bağlı. İp iki kare kenarı kadar uzun ve gergin. İpi uzatmadan ve gevşetmeden boşta kalan ucunu hangi işarete götürebiliriz?",
+      "img": "/daily/v3-r1/media/22ae6b66790fd6cd460088ea9748ce8246b9f82df942ee2ca82825051679af15.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/b9260c5bba5035f4bfd5b6c3518bfe4bd6125eaeba80d9acfa388cc3f6358000.svg",
+          "description": "Kırmızı kare"
+        },
+        {
+          "img": "/daily/v3-r1/media/3c7e7395367a18dc2bfb5353367ad6b3589d2a353350ba36b9b2557acbaa5e33.svg",
+          "description": "Yeşil daire"
+        },
+        {
+          "img": "/daily/v3-r1/media/89de2476b7a12006340441b9f243124efb04eba1ff570d91352c1e0dedefb10e.svg",
+          "description": "Mor üçgen"
+        },
+        {
+          "img": "/daily/v3-r1/media/713411a4370ccb0f31d261e6f300857972f51ac07d731d46f59f3e5d983f6627.svg",
+          "description": "Mavi baklava"
+        }
+      ],
+      "answer": 1,
+      "steps": [
+        "İpin bağlı olduğu noktadan her işarete olan uzaklığı karşılaştır. İp gergin kalmalı.",
+        "Yeşil daire sabit noktadan tam iki kare yukarıda. İp aynı uzunlukta gergin kalır."
+      ],
+      "solution": "Yeşil daire sabit noktadan tam iki kare yukarıda. İp aynı uzunlukta gergin kalır.",
+      "feedback": [
+        "Kırmızı kare yalnız bir kare uzaklıkta; ip gevşer.",
+        "Yeşil daire sabit noktadan tam iki kare yukarıda. İp aynı uzunlukta gergin kalır.",
+        "Mor üçgen üç kare ötede; ip yetişmez.",
+        "Bir sağ bir aşağı çapraz uzaklığı iki kare kenarından daha kısadır; ip gergin kalmaz."
+      ],
+      "sceneDescription": "Yedi sütun beş sıralı kareli alan. İp ortadaki sabit noktadan iki kare sola uzanıyor. Yeşil daire iki kare yukarı; kırmızı kare bir kare sağ; mor üçgen üç kare sağ; mavi baklava bir sağ bir aşağı.",
+      "hint": "İpin bağlı olduğu noktadan her işarete olan uzaklığı karşılaştır. İp gergin kalmalı.",
+      "audioText": {
+        "prompt": "İpin bir ucu ortadaki noktaya bağlı. İp iki kare kenarı kadar uzun ve gergin. İpi uzatmadan ve gevşetmeden boşta kalan ucunu hangi işarete götürebiliriz?",
+        "solution": "Yeşil daire sabit noktadan tam iki kare yukarıda. İp aynı uzunlukta gergin kalır.",
+        "feedback0": "Kırmızı kare yalnız bir kare uzaklıkta; ip gevşer.",
+        "feedback1": "Yeşil daire sabit noktadan tam iki kare yukarıda. İp aynı uzunlukta gergin kalır.",
+        "feedback2": "Mor üçgen üç kare ötede; ip yetişmez.",
+        "feedback3": "Bir sağ bir aşağı çapraz uzaklığı iki kare kenarından daha kısadır; ip gergin kalmaz."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/9be410bab2ac630ee518ab0009b6b47699f8e38e4ff48491b773aa4904e4530e.mp3",
+        "solution": "/daily/v3-r1/media/0733b6d5b1857429645903620a3a239b858f5d0bf2889e27d84f09e9779a7b7d.mp3",
+        "feedback0": "/daily/v3-r1/media/cc0cfd78a54c009aba1afe50a0d7a691ca1b34d0ff03e328d9e45518257f50a6.mp3",
+        "feedback1": "/daily/v3-r1/media/0733b6d5b1857429645903620a3a239b858f5d0bf2889e27d84f09e9779a7b7d.mp3",
+        "feedback2": "/daily/v3-r1/media/6d1192ea6b3da94c8ce8e117b885f77a67df6735b16a693629ef9d6e5d7faa72.mp3",
+        "feedback3": "/daily/v3-r1/media/1f715b16eaafc43855128bcd361b69dfb0764d3e8e264fad4bcf08ec4e10cd74.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-01-A13",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-01",
+        "uid": "2027-01-01-A13",
+        "section": "Ana",
+        "code": "05.05",
+        "topicName": "Onaylı soru kodu 05.14",
+        "subName": "Bir simetrik düzeni tek izinli değişiklikle onarma.",
+        "level": "Orta"
+      },
+      "title": "Aynalı panoyu tek taşla düzelt",
+      "level": "Orta",
+      "prompt": "Yalnız yıldızla işaretli kırmızı taşı boş bir kareye taşı. Kesikli çizgiden katlayınca bütün kırmızı taşlar karşılıklı gelsin. Hangi pano oluşmalı?",
+      "img": "/daily/v3-r1/media/4bfaa16fb13e25d4c092b730095b59196ef066d13701cf50aea4ec7553568d41.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/b2ac2c9d151727fd8fec20c0be816ecb571650a558689eee9cbc1872e904e261.svg",
+          "description": "İşaretli taş ikinci sıra en sağa taşınmış"
+        },
+        {
+          "img": "/daily/v3-r1/media/7793bdf31a49a4f9f97d01d7887aa5a16f385150bdd4203229ae67824c65047b.svg",
+          "description": "İkinci sıra ikinci sütuna taşınmış"
+        },
+        {
+          "img": "/daily/v3-r1/media/d4043e628e5c52866e9b45916d33bedb2a912aaeefa1689c094f15a518048091.svg",
+          "description": "Üçüncü sıra üçüncü sütuna taşınmış"
+        },
+        {
+          "img": "/daily/v3-r1/media/7566c4d9a6fe8e081a455d86fb761febccf5e0e32eca3145624414a9c1b3fa1d.svg",
+          "description": "Üçüncü sıra en sağa taşınmış"
+        }
+      ],
+      "answer": 0,
+      "steps": [
+        "İkinci sıradaki en sol kırmızı taşın tam karşısında hangi kare olmalı?",
+        "İkinci sıranın en sağ karesine taşırsak iki uçta eş taş olur. Diğer sıralar zaten doğru."
+      ],
+      "solution": "İkinci sıranın en sağ karesine taşırsak iki uçta eş taş olur. Diğer sıralar zaten doğru.",
+      "feedback": [
+        "İkinci sıranın en sağ karesine taşırsak iki uçta eş taş olur. Diğer sıralar zaten doğru.",
+        "İkinci sırada iki taş da sol tarafta kalır.",
+        "İkinci sıra sol uç eşsiz kalır; üçüncü sırada da tek taş oluşur.",
+        "İkinci ve üçüncü sıradaki taşlar aynı yatay sırada karşılıklı olmaz."
+      ],
+      "sceneDescription": "4x4 panoda kırmızı taşlar sol üst, sağ üst, ikinci sıra sol, ikinci sıra üçüncü sütunda işaretli, son sıra ikinci ve üçüncü sütun. Dikey orta çizgi kesikli.",
+      "hint": "İkinci sıradaki en sol kırmızı taşın tam karşısında hangi kare olmalı?",
+      "audioText": {
+        "prompt": "Yalnız yıldızla işaretli kırmızı taşı boş bir kareye taşı. Kesikli çizgiden katlayınca bütün kırmızı taşlar karşılıklı gelsin. Hangi pano oluşmalı?",
+        "solution": "İkinci sıranın en sağ karesine taşırsak iki uçta eş taş olur. Diğer sıralar zaten doğru.",
+        "feedback0": "İkinci sıranın en sağ karesine taşırsak iki uçta eş taş olur. Diğer sıralar zaten doğru.",
+        "feedback1": "İkinci sırada iki taş da sol tarafta kalır.",
+        "feedback2": "İkinci sıra sol uç eşsiz kalır; üçüncü sırada da tek taş oluşur.",
+        "feedback3": "İkinci ve üçüncü sıradaki taşlar aynı yatay sırada karşılıklı olmaz."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/fde9c3af8f3c8c6621625f22b44011bca82368bc72e236b54d61dab54d37df51.mp3",
+        "solution": "/daily/v3-r1/media/505c17e14c94305a71b2dac8f7dd44de749479bd892791bb0243b23bf1dc1add.mp3",
+        "feedback0": "/daily/v3-r1/media/505c17e14c94305a71b2dac8f7dd44de749479bd892791bb0243b23bf1dc1add.mp3",
+        "feedback1": "/daily/v3-r1/media/568714b0879dd6525cbe01227139ae114114c0fb0381e3251752ce1e5084a3ac.mp3",
+        "feedback2": "/daily/v3-r1/media/2014e92a3cee8fa50ccee514ef9b7182043f2988a7dfd9e0eb54590d32ef7d74.mp3",
+        "feedback3": "/daily/v3-r1/media/16e206543c5ba35df1de3b1324f4daa827c67bf6fdcd0a195594726003379327.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-01-A14",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-01",
+        "uid": "2027-01-01-A14",
+        "section": "Ana",
+        "code": "05.05",
+        "topicName": "Onaylı soru kodu 05.14",
+        "subName": "İki ayrı yansıma işleminin sonucu olan dört simetrik konumu üretme.",
+        "level": "Zor"
+      },
+      "title": "İki kez katlanan kar kâğıdı",
+      "level": "Zor",
+      "prompt": "Kare kâğıdı önce sağdan sola, sonra aşağıdan yukarıya katladık. Katlı kâğıdın gösterilen yerine tek delik açtık. İki katlamayı da açınca hangi görüntü oluşur?",
+      "img": "/daily/v3-r1/media/e390103d19d4008c8a8b47c7181efc0f4c7dc7b048cea4a5d562064eb249e22e.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/10e118f2f00a645b4f17eeb9b9834c55a11c516357e70df1b39931e35e566b1d.svg",
+          "description": "En üst iki sıranın ortadaki ikişer karesinde delik"
+        },
+        {
+          "img": "/daily/v3-r1/media/c551fa39dd55f1f79099eac7d2ff73837f26f59e93f5b7d1061f1cc82e8a99af.svg",
+          "description": "Dört köşe karesinde delik"
+        },
+        {
+          "img": "/daily/v3-r1/media/b32f6f3911a4316d1a7e29d48aa170208647e134b89ca5253bd319dc7e686e98.svg",
+          "description": "Ortadaki dört karede delik"
+        },
+        {
+          "img": "/daily/v3-r1/media/5aa6b6c54261489d313ea95fad5a9e98e02932de10ffe05bdfc0e8649329e8ac.svg",
+          "description": "Üst ve alt sıraların ortadaki ikişer karesinde delik"
+        }
+      ],
+      "answer": 3,
+      "steps": [
+        "Son katlamayı açınca deliğin yukarı-aşağı karşılığı oluşur. İlk katlamayı açınca sağ-sol karşılıkları da gelir.",
+        "İlk deliğin üst sıradaki ikinci yeri, aşağı-yukarı açılınca alt sırada da eşini oluşturur. Sağ yarı açılınca her iki sıranın üçüncü karesinde delik olur."
+      ],
+      "solution": "İlk deliğin üst sıradaki ikinci yeri, aşağı-yukarı açılınca alt sırada da eşini oluşturur. Sağ yarı açılınca her iki sıranın üçüncü karesinde delik olur.",
+      "feedback": [
+        "İkinci katlamayı açınca ilk ve son sıra karşılıklı olmalı; yalnız ilk iki sırada kalamaz.",
+        "Delik katlı kâğıdın sol üstünde değil, sağ üstündeydi. Bu yüzden dış köşelerde olmaz.",
+        "Delik katlı kâğıdın alt sırasında değil, üst sırasında. Dört delik dış üst ve alt sıralarda kalır.",
+        "İlk deliğin üst sıradaki ikinci yeri, aşağı-yukarı açılınca alt sırada da eşini oluşturur. Sağ yarı açılınca her iki sıranın üçüncü karesinde delik olur."
+      ],
+      "sceneDescription": "4x4 kâğıdın sağ yarısı sola katlanır. 2x4 katlı kâğıdın alt yarısı yukarı katlanır. Son 2x2 kâğıtta sağ üst kareye delik açılır.",
+      "hint": "Son katlamayı açınca deliğin yukarı-aşağı karşılığı oluşur. İlk katlamayı açınca sağ-sol karşılıkları da gelir.",
+      "audioText": {
+        "prompt": "Kare kâğıdı önce sağdan sola, sonra aşağıdan yukarıya katladık. Katlı kâğıdın gösterilen yerine tek delik açtık. İki katlamayı da açınca hangi görüntü oluşur?",
+        "solution": "İlk deliğin üst sıradaki ikinci yeri, aşağı-yukarı açılınca alt sırada da eşini oluşturur. Sağ yarı açılınca her iki sıranın üçüncü karesinde delik olur.",
+        "feedback0": "İkinci katlamayı açınca ilk ve son sıra karşılıklı olmalı; yalnız ilk iki sırada kalamaz.",
+        "feedback1": "Delik katlı kâğıdın sol üstünde değil, sağ üstündeydi. Bu yüzden dış köşelerde olmaz.",
+        "feedback2": "Delik katlı kâğıdın alt sırasında değil, üst sırasında. Dört delik dış üst ve alt sıralarda kalır.",
+        "feedback3": "İlk deliğin üst sıradaki ikinci yeri, aşağı-yukarı açılınca alt sırada da eşini oluşturur. Sağ yarı açılınca her iki sıranın üçüncü karesinde delik olur."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/afffe1c195c2e9a0653c18eac0fc314a3cbbdcce44126bedae2fa8d385904df1.mp3",
+        "solution": "/daily/v3-r1/media/d692a11ea88708e450aa311bfcd0d4aeb2a49a24948f77a981a9d66c4247f605.mp3",
+        "feedback0": "/daily/v3-r1/media/cc00ec0c75a7fdf0ece4fa400e78a196cdaabde4d00cfcccab1ff074be0c28b3.mp3",
+        "feedback1": "/daily/v3-r1/media/432d75a0efb7a0c445227adce7fff072f8a6e3dcb4c5ca76359d0930a1a4a840.mp3",
+        "feedback2": "/daily/v3-r1/media/df172e11b5764a826ea06983fabf2a1b2460529bedca49f1e139b1c2b484c3a2.mp3",
+        "feedback3": "/daily/v3-r1/media/d692a11ea88708e450aa311bfcd0d4aeb2a49a24948f77a981a9d66c4247f605.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-01-A15",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-01",
+        "uid": "2027-01-01-A15",
+        "section": "Ana",
+        "code": "18.03",
+        "topicName": "Görsel sayma ve dikkat",
+        "subName": "Aynı sayıda tekrarlanan iki farklı ilerleme hızını birlikte hesaplama.",
+        "level": "Orta"
+      },
+      "title": "Kış yarışında üç zil",
+      "level": "Orta",
+      "prompt": "İki kayakçı da en soldaki kareden başlıyor. Her zilde mavi kayakçı iki kare, mor kayakçı bir kare ilerliyor. Üç zil sonra hangi görüntü oluşur?",
+      "img": "/daily/v3-r1/media/5387ad98987c23b2cd66b2ad32376aa26df03a9668609eda9e6a6838c3a36fa9.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/abc79b7c5bce4ad0b1a44f809951a2ff30f78b74080acde2f3337f52ec000488.svg",
+          "description": "Mavi altı, mor iki adım sağda"
+        },
+        {
+          "img": "/daily/v3-r1/media/836270538f8f21f63683726cd1d8254be8fad982872f6e8a7734a74e2c7cbfed.svg",
+          "description": "Mavi dört, mor üç adım sağda"
+        },
+        {
+          "img": "/daily/v3-r1/media/6c7c2ba59517ff02683f7b9660954fd49c1e21e84a7ecabccd3e71f4ace328c4.svg",
+          "description": "Mavi altı, mor üç adım sağda"
+        },
+        {
+          "img": "/daily/v3-r1/media/df50157404ecac4816099e5c40c4cd4d26c1f5c948b65dc91209d49a5df3063d.svg",
+          "description": "Mavi beş, mor üç adım sağda"
+        }
+      ],
+      "answer": 2,
+      "steps": [
+        "Her zil için iki ve bir kareyi ayrı ayrı say. Başlangıç karesi adım değildir.",
+        "Mavi iki artı iki artı iki, altı kare; mor bir artı bir artı bir, üç kare ilerler."
+      ],
+      "solution": "Mavi iki artı iki artı iki, altı kare; mor bir artı bir artı bir, üç kare ilerler.",
+      "feedback": [
+        "Mor yalnız iki zil kadar ilerlemiş.",
+        "Mavi yalnız iki zil kadar ilerlemiş.",
+        "Mavi iki artı iki artı iki, altı kare; mor bir artı bir artı bir, üç kare ilerler.",
+        "Mavinin her zilde çift kare ilerlemesi gerekir; üç zilde beş değil altı."
+      ],
+      "sceneDescription": "Bir zil örneğinde mavi iki kare sağa, mor bir kare sağa ilerliyor.",
+      "hint": "Her zil için iki ve bir kareyi ayrı ayrı say. Başlangıç karesi adım değildir.",
+      "audioText": {
+        "prompt": "İki kayakçı da en soldaki kareden başlıyor. Her zilde mavi kayakçı iki kare, mor kayakçı bir kare ilerliyor. Üç zil sonra hangi görüntü oluşur?",
+        "solution": "Mavi iki artı iki artı iki, altı kare; mor bir artı bir artı bir, üç kare ilerler.",
+        "feedback0": "Mor yalnız iki zil kadar ilerlemiş.",
+        "feedback1": "Mavi yalnız iki zil kadar ilerlemiş.",
+        "feedback2": "Mavi iki artı iki artı iki, altı kare; mor bir artı bir artı bir, üç kare ilerler.",
+        "feedback3": "Mavinin her zilde çift kare ilerlemesi gerekir; üç zilde beş değil altı."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/bce17e0eca38f98d3bbeb79eb895e2342da8e5ebfc5c4915717e23dfcab28b71.mp3",
+        "solution": "/daily/v3-r1/media/d1d759dd76f0ba567647668fa984b50104cd76b7d1bddba5eb46ec0247b2cb1a.mp3",
+        "feedback0": "/daily/v3-r1/media/c3ae100440ed0f1fd8ebf2dfa3fbbf9fe1235c855d3c85882595ce203001f74e.mp3",
+        "feedback1": "/daily/v3-r1/media/2ce841cd9c90c0a0eed9c25ff2bf550441efd2f62566d8427bd821792f91907f.mp3",
+        "feedback2": "/daily/v3-r1/media/d1d759dd76f0ba567647668fa984b50104cd76b7d1bddba5eb46ec0247b2cb1a.mp3",
+        "feedback3": "/daily/v3-r1/media/d5d509b6844dd933227b9de672b0ee8826289b25c054a6d3e0c9cf9d9edf12fd.mp3"
+      }
+    }
+  ],
+  "bonus": [
+    {
+      "id": "D-2027-01-01-B01",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-01",
+        "uid": "2027-01-01-B01",
+        "section": "Bonus",
+        "code": "05.05",
+        "topicName": "Onaylı soru kodu 05.14",
+        "subName": "Noktasal temas, kenar teması ve alan örtüşmesini ayırt etme.",
+        "level": "Kolay"
+      },
+      "title": "Köşesinden buluşan iki karo",
+      "level": "Kolay",
+      "prompt": "İki kare yalnızca bir köşede birbirine değsin. Kenarları boyunca değmesin ve üst üste gelmesin. Hangi görüntü doğru?",
+      "img": "/daily/v3-r1/media/6442a062a053bcb082a9609e046605bbbd3bd4abc7a295f550fea33b53369b6d.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/2197240d1570f9b53cd049fa0a8377ee714ef52f613ef94eedfb4a6eb880280f.svg",
+          "description": "Karelerin yan kenarları değiyor"
+        },
+        {
+          "img": "/daily/v3-r1/media/c82ee890a7f7b56fe40b04092cc9269cbc77f17c0ba0315743f365ac34ab29c3.svg",
+          "description": "Kareler sağ alt ve sol üst köşelerinden değiyor"
+        },
+        {
+          "img": "/daily/v3-r1/media/493d118391b86ba4f3e53d06b76483e1c7157d55f7ffb23e4e75c5d2891034f3.svg",
+          "description": "Kareler birbirinden ayrı"
+        },
+        {
+          "img": "/daily/v3-r1/media/2772f0e0edfaa54f38661568d57f4f2a6d4aba6a7a3eb519b3978b6f272a9399.svg",
+          "description": "Kareler kısmen üst üste"
+        }
+      ],
+      "answer": 1,
+      "steps": [
+        "İki karonun sadece bir noktasının ortak olup olmadığına bak.",
+        "İki karonun yalnız tek köşesi ortak."
+      ],
+      "solution": "İki karonun yalnız tek köşesi ortak.",
+      "feedback": [
+        "Bir kenar boyunca temas var.",
+        "İki karonun yalnız tek köşesi ortak.",
+        "Aralarında boşluk olduğu için değmiyor.",
+        "Karelerin bir bölümü üst üste geliyor."
+      ],
+      "sceneDescription": "Kırmızı karonun dört köşesi sarı küçük noktalarla gösteriliyor.",
+      "hint": "İki karonun sadece bir noktasının ortak olup olmadığına bak.",
+      "audioText": {
+        "prompt": "İki kare yalnızca bir köşede birbirine değsin. Kenarları boyunca değmesin ve üst üste gelmesin. Hangi görüntü doğru?",
+        "solution": "İki karonun yalnız tek köşesi ortak.",
+        "feedback0": "Bir kenar boyunca temas var.",
+        "feedback1": "İki karonun yalnız tek köşesi ortak.",
+        "feedback2": "Aralarında boşluk olduğu için değmiyor.",
+        "feedback3": "Karelerin bir bölümü üst üste geliyor."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/bfd08bab33a7f613c87e233d6d0c775b7e5fa992283147bc3a4355e33a6e6376.mp3",
+        "solution": "/daily/v3-r1/media/fb80f3eeb3c8647d756b4f250c8265927e512661e079ca28fc64e89791dc7fb4.mp3",
+        "feedback0": "/daily/v3-r1/media/bd393986dc5c8fb1c6ee6d02de24847d078014e1c7952e241999d71c73e81e2b.mp3",
+        "feedback1": "/daily/v3-r1/media/fb80f3eeb3c8647d756b4f250c8265927e512661e079ca28fc64e89791dc7fb4.mp3",
+        "feedback2": "/daily/v3-r1/media/0cb0691bdef636824ff9d4698fb7f3766355422dd0d473cce3eecf3ea4ef080d.mp3",
+        "feedback3": "/daily/v3-r1/media/d2fb2b585851d5104c06794d9b7b2c24664e0240b191f77c0e10ed3f444808d0.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-01-B02",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-01",
+        "uid": "2027-01-01-B02",
+        "section": "Bonus",
+        "code": "18.03",
+        "topicName": "Görsel sayma ve dikkat",
+        "subName": "Bir bütünün bir öğesini kaldırarak iki eş parçaya ayrılmasını planlama.",
+        "level": "Orta"
+      },
+      "title": "Boncuk zincirini ikiye ayır",
+      "level": "Orta",
+      "prompt": "İşaretli boncuğu ve iki yanındaki bağlantıları çıkaracağız. Geriye eşit sayıda boncuktan oluşan iki zincir kalsın. Hangi boncuk çıkarılmalı?",
+      "img": "/daily/v3-r1/media/fc55e14d9ef0bb60c760423783b7079a0e3100bc25a7e742b44451269c513039.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/76da529be78ecd1efd6fe174d09250311195356df59f0634105c6a854bb5584f.svg",
+          "description": "Altıncı boncuk"
+        },
+        {
+          "img": "/daily/v3-r1/media/d205c9ed3ecc3dce5c36eec09502da78794bf4c2b4a4c13e0bb83d3a6c6f1d8e.svg",
+          "description": "Üçüncü boncuk"
+        },
+        {
+          "img": "/daily/v3-r1/media/8d4262fd1f9f933c58e62065480de507a54b9983809eda92bd550de79ab47e7a.svg",
+          "description": "Beşinci boncuk"
+        },
+        {
+          "img": "/daily/v3-r1/media/fe402b4e82f35e636e4edf4ab75f0bb3a4dd81139b756c68c3a856a5a713f914.svg",
+          "description": "Sekizinci boncuk"
+        }
+      ],
+      "answer": 2,
+      "steps": [
+        "Çıkarılan boncuğu sayma; iki tarafta kaç boncuk kalıyor?",
+        "Beşinci boncuk çıkınca sol tarafta dört, sağ tarafta dört kalır."
+      ],
+      "solution": "Beşinci boncuk çıkınca sol tarafta dört, sağ tarafta dört kalır.",
+      "feedback": [
+        "Solda beş, sağda üç kalır.",
+        "Solda iki, sağda altı kalır.",
+        "Beşinci boncuk çıkınca sol tarafta dört, sağ tarafta dört kalır.",
+        "Solda yedi, sağda bir kalır."
+      ],
+      "sceneDescription": "Dokuz renkli boncuk bir ip üzerinde soldan sağa sıralı.",
+      "hint": "Çıkarılan boncuğu sayma; iki tarafta kaç boncuk kalıyor?",
+      "audioText": {
+        "prompt": "İşaretli boncuğu ve iki yanındaki bağlantıları çıkaracağız. Geriye eşit sayıda boncuktan oluşan iki zincir kalsın. Hangi boncuk çıkarılmalı?",
+        "solution": "Beşinci boncuk çıkınca sol tarafta dört, sağ tarafta dört kalır.",
+        "feedback0": "Solda beş, sağda üç kalır.",
+        "feedback1": "Solda iki, sağda altı kalır.",
+        "feedback2": "Beşinci boncuk çıkınca sol tarafta dört, sağ tarafta dört kalır.",
+        "feedback3": "Solda yedi, sağda bir kalır."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/c02692439c83c5c4212f10bd18266f121f3bf617778362eb54eac939a1b393ff.mp3",
+        "solution": "/daily/v3-r1/media/34fe78b07b1e667788d467bd117b592bd7f51755491a570f651c06c8e7f80d0a.mp3",
+        "feedback0": "/daily/v3-r1/media/8140f5d6d6011c176589f70d8e2910dca35b56ad53d21d92315286f1f3423a59.mp3",
+        "feedback1": "/daily/v3-r1/media/2afed8a8f973a6c7bbc37ef2e6a48054c4511b201f3a0ac27e6b33c26266590a.mp3",
+        "feedback2": "/daily/v3-r1/media/34fe78b07b1e667788d467bd117b592bd7f51755491a570f651c06c8e7f80d0a.mp3",
+        "feedback3": "/daily/v3-r1/media/2f8ae7b695bb22d40b0d66a7885b684fabec7232187e064390b4b8ad6934f2ec.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-01-B03",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-01",
+        "uid": "2027-01-01-B03",
+        "section": "Bonus",
+        "code": "23.02",
+        "topicName": "Kodlama, labirent, planlama ve strateji",
+        "subName": "İki kesimle oluşan dört bölgede iki ayrı sayma koşulunu eş zamanlı sağlama.",
+        "level": "Zor"
+      },
+      "title": "İki çizgiyle dört eş hediye",
+      "level": "Zor",
+      "prompt": "Bir dikey ve bir yatay çizgiyle tahtayı dört bölüme ayıracağız. Her bölümde tam bir yıldız ve tam bir mavi jeton olsun. Hangi iki çizgi doğru?",
+      "img": "/daily/v3-r1/media/5b9d8dfc1d23bafe3c9814eda020a15376e39f97d8d9f8e10fa24303dfbafd8a.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/92a34cdfd94f1f60e209ab096a2824e3dd46f0bd44157fcecf76091089d79dec.svg",
+          "description": "Dikey çizgi birinci sütundan sonra, yatay ortada"
+        },
+        {
+          "img": "/daily/v3-r1/media/df7e3bdada4012539eb12ab52ced4f19377840739c07fc6511d47d7241b501fb.svg",
+          "description": "İki çizgi de ortada"
+        },
+        {
+          "img": "/daily/v3-r1/media/0f21cd778b3cc34aafa01c0a31d0e5985f8425fd512bb8994634e197dc418765.svg",
+          "description": "Dikey ortada, yatay ilk sıradan sonra"
+        },
+        {
+          "img": "/daily/v3-r1/media/42dd53ec1f08bce7b61edca23c0fd25694e6349584eaebc3c1de9103db6da47d.svg",
+          "description": "Dikey üçüncü sütundan sonra, yatay üçüncü sıradan sonra"
+        }
+      ],
+      "answer": 1,
+      "steps": [
+        "Dört bölümü ayrı ayrı incele: yalnız yıldızları değil, mavi jetonları da say.",
+        "Dört bölümün her birinde bir yıldız ve bir mavi jeton var."
+      ],
+      "solution": "Dört bölümün her birinde bir yıldız ve bir mavi jeton var.",
+      "feedback": [
+        "Yıldızlar dört bölüme dağılır ama sol alt bölümde mavi jeton yok.",
+        "Dört bölümün her birinde bir yıldız ve bir mavi jeton var.",
+        "Mavi jetonlar dört bölüme dağılır ama sol üst bölümde yıldız yok.",
+        "Birkaç bölümde iki işaret birden birikiyor; başka bölümler boş kalıyor."
+      ],
+      "sceneDescription": "4x4 tahta: yıldızlar birinci satır dördüncü, ikinci satır birinci, üçüncü satır birinci, dördüncü satır dördüncü karelerde. Mavi jetonlar birinci satır birinci ve üçüncü, üçüncü satır dördüncü, dördüncü satır ikinci karelerde.",
+      "hint": "Dört bölümü ayrı ayrı incele: yalnız yıldızları değil, mavi jetonları da say.",
+      "audioText": {
+        "prompt": "Bir dikey ve bir yatay çizgiyle tahtayı dört bölüme ayıracağız. Her bölümde tam bir yıldız ve tam bir mavi jeton olsun. Hangi iki çizgi doğru?",
+        "solution": "Dört bölümün her birinde bir yıldız ve bir mavi jeton var.",
+        "feedback0": "Yıldızlar dört bölüme dağılır ama sol alt bölümde mavi jeton yok.",
+        "feedback1": "Dört bölümün her birinde bir yıldız ve bir mavi jeton var.",
+        "feedback2": "Mavi jetonlar dört bölüme dağılır ama sol üst bölümde yıldız yok.",
+        "feedback3": "Birkaç bölümde iki işaret birden birikiyor; başka bölümler boş kalıyor."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/6cd468c7c928e6883f638fddfbeb61530e3e58ccfdea16f17ea5de372e5604e0.mp3",
+        "solution": "/daily/v3-r1/media/8cade057c17185054a7fc3b576da450dc26875d4ba2962664fb9445cc5b817fe.mp3",
+        "feedback0": "/daily/v3-r1/media/9ea5c78ab181b90fbb909a07d7a765f908062b6df87b24d846d3f1a2400899e2.mp3",
+        "feedback1": "/daily/v3-r1/media/8cade057c17185054a7fc3b576da450dc26875d4ba2962664fb9445cc5b817fe.mp3",
+        "feedback2": "/daily/v3-r1/media/2c3b2b3096ef3b515359f9d8a534c4e9ef42b175a21832af6198a8c5e4a1350a.mp3",
+        "feedback3": "/daily/v3-r1/media/00951601c9e8d7b936548b4281c02979fd4890c898addb644be135fb6e99673b.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-01-B04",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-01",
+        "uid": "2027-01-01-B04",
+        "section": "Bonus",
+        "code": "05.05",
+        "topicName": "Onaylı soru kodu 05.14",
+        "subName": "Dağınık nesnelerin en küçük çevreleyen dikdörtgenini belirleme.",
+        "level": "Orta"
+      },
+      "title": "Oyuncakları örten en küçük örtü",
+      "level": "Orta",
+      "prompt": "Dört oyuncağın hepsi dikdörtgen örtünün altında kalsın. Örtüyü döndürmeden karelere hizalayacağız. Bütün oyuncakları örten en küçük örtü hangisi?",
+      "img": "/daily/v3-r1/media/879cfd7822c9b62e3c26eae14de777b74563b261a8b49d779206e2b59c844fa1.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/314751635b0f9fd9e5f139a818570eb7329b799b7c0c6d216d6382e10fd7e808.svg",
+          "description": "Dört kare geniş, üç kare yüksek"
+        },
+        {
+          "img": "/daily/v3-r1/media/49817dc6e70d968bdb0eff78f04769056170bbb2ab64a56dab3972caa6099002.svg",
+          "description": "Üç kare geniş, dört kare yüksek"
+        },
+        {
+          "img": "/daily/v3-r1/media/8bc7ed2422223776ae47a71bc7ce9aa5bb2ce58a1aac3a43969f205661f32c91.svg",
+          "description": "Dört kare geniş, dört kare yüksek"
+        },
+        {
+          "img": "/daily/v3-r1/media/4a8f7578e03c595647fc7bb8bc7cedd5bcadb9fadab642d5f6a6f9e05bc397b8.svg",
+          "description": "Beş kare geniş, iki kare yüksek"
+        }
+      ],
+      "answer": 0,
+      "steps": [
+        "En soldakiyle en sağdaki oyuncak arasındaki kareleri say. Sonra üstten alta say.",
+        "Genişlik dört, yükseklik üç kare yeterli. Gereksiz bir sıra yok."
+      ],
+      "solution": "Genişlik dört, yükseklik üç kare yeterli. Gereksiz bir sıra yok.",
+      "feedback": [
+        "Genişlik dört, yükseklik üç kare yeterli. Gereksiz bir sıra yok.",
+        "Üç kare genişlik iki uçtaki oyuncaklara aynı anda yetişmez.",
+        "Dördünü de örter ama üç sıra yeterliyken dört sıra kullanıyor. En küçük değil.",
+        "İki kare yükseklik, üst ve alt oyuncağı aynı anda örtemez."
+      ],
+      "sceneDescription": "5x5 parkurda nesneler ikinci sırada ikinci ve beşinci, dördüncü sırada üçüncü ve beşinci karelerde.",
+      "hint": "En soldakiyle en sağdaki oyuncak arasındaki kareleri say. Sonra üstten alta say.",
+      "audioText": {
+        "prompt": "Dört oyuncağın hepsi dikdörtgen örtünün altında kalsın. Örtüyü döndürmeden karelere hizalayacağız. Bütün oyuncakları örten en küçük örtü hangisi?",
+        "solution": "Genişlik dört, yükseklik üç kare yeterli. Gereksiz bir sıra yok.",
+        "feedback0": "Genişlik dört, yükseklik üç kare yeterli. Gereksiz bir sıra yok.",
+        "feedback1": "Üç kare genişlik iki uçtaki oyuncaklara aynı anda yetişmez.",
+        "feedback2": "Dördünü de örter ama üç sıra yeterliyken dört sıra kullanıyor. En küçük değil.",
+        "feedback3": "İki kare yükseklik, üst ve alt oyuncağı aynı anda örtemez."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/35774998df42f559ee33c6a2b61a6eb2e49fafb0bcf16e5a980d9ae377e9fe76.mp3",
+        "solution": "/daily/v3-r1/media/cfd55e6c53a90aceb8ea508a4dab821db5b9ba402c897c385fc13ef60b3ed7ed.mp3",
+        "feedback0": "/daily/v3-r1/media/cfd55e6c53a90aceb8ea508a4dab821db5b9ba402c897c385fc13ef60b3ed7ed.mp3",
+        "feedback1": "/daily/v3-r1/media/2237b9d401ea7ffde9730a42a4026445c58fef81d2503a4c4fbd3a430d77d9bc.mp3",
+        "feedback2": "/daily/v3-r1/media/866cd91255d727477a540e01c20031b869ae1d2d8afb58817a4a4b4b808b2266.mp3",
+        "feedback3": "/daily/v3-r1/media/627d1435bedac2714fc39653cce0b304c39ae59d5520b1c3cd7fa60bfeebe1d9.mp3"
+      }
+    },
+    {
+      "id": "D-2027-01-01-B05",
+      "kind": "test",
+      "format": "v3-r1",
+      "plan": {
+        "date": "2027-01-01",
+        "uid": "2027-01-01-B05",
+        "section": "Bonus",
+        "code": "05.05",
+        "topicName": "Onaylı soru kodu 05.14",
+        "subName": "Üç boyutlu dönüşlerde yüzlerin yeni konumlarını iki adım boyunca izleme.",
+        "level": "Zor"
+      },
+      "title": "Renkli küp iki kez yuvarlanıyor",
+      "level": "Zor",
+      "prompt": "Küpün karşılıklı yüzleri sağda gösterilmiş. Önce mavi sağ yüzü yere gelecek şekilde sağa yuvarla. Sonra pembe ön yüzü yere gelecek şekilde öne yuvarla. Küp nasıl görünür?",
+      "img": "/daily/v3-r1/media/05ab4439442c59a4a13c16e72f5f749628b06e3f687f542f26d9829328b79cd5.svg",
+      "options": [
+        {
+          "img": "/daily/v3-r1/media/a848e330c6400e21d7c1bde38b44fc50ccabb418a2ab317fdf66aefa5312ec80.svg",
+          "description": "Üst mor, ön yeşil, sağ mavi"
+        },
+        {
+          "img": "/daily/v3-r1/media/e47702f47eb82da427604005cd28e68a00f18d240e16cb8061c091c6ab35363b.svg",
+          "description": "Üst yeşil, ön pembe, sağ sarı"
+        },
+        {
+          "img": "/daily/v3-r1/media/389feed5950ab52a83838249a37eaa5346e1c6311d82420745b7c76d67c938e0.svg",
+          "description": "Üst yeşil, ön sarı, sağ mor"
+        },
+        {
+          "img": "/daily/v3-r1/media/0074b1e0b1c9905bdf23476391676b02e08de4369d9361caf4ccf931dcab4f21.svg",
+          "description": "Üst mor, ön yeşil, sağ sarı"
+        }
+      ],
+      "answer": 3,
+      "steps": [
+        "Mavi yere inince yeşil üste ve sarı sağa gelir. Bir sonraki yuvarlanmada pembe yere iner.",
+        "İlk yuvarlanmada mavi aşağı, yeşil yukarı, sarı sağa geçer. İkinci yuvarlanmada pembe aşağı, mor yukarı, yeşil öne gelir. Sarı sağda kalır."
+      ],
+      "solution": "İlk yuvarlanmada mavi aşağı, yeşil yukarı, sarı sağa geçer. İkinci yuvarlanmada pembe aşağı, mor yukarı, yeşil öne gelir. Sarı sağda kalır.",
+      "feedback": [
+        "İlk yuvarlanmada sağ yüz artık mavi değil sarı olur. İkinci hareket sağ yüzü değiştirmez.",
+        "Bu görüntü yalnız ilk yuvarlanmadan sonra oluşur.",
+        "Bu sonuç iki hareketi ters sırada yapınca oluşur.",
+        "İlk yuvarlanmada mavi aşağı, yeşil yukarı, sarı sağa geçer. İkinci yuvarlanmada pembe aşağı, mor yukarı, yeşil öne gelir. Sarı sağda kalır."
+      ],
+      "sceneDescription": "Başlangıçta üst sarı, sol öndeki pembe, sağdaki mavi. Karşıt çiftler sarı-turuncu, pembe-mor, mavi-yeşil. Önce sağa, sonra bize bakan pembe yüz üzerine yuvarlanır.",
+      "hint": "Mavi yere inince yeşil üste ve sarı sağa gelir. Bir sonraki yuvarlanmada pembe yere iner.",
+      "audioText": {
+        "prompt": "Küpün karşılıklı yüzleri sağda gösterilmiş. Önce mavi sağ yüzü yere gelecek şekilde sağa yuvarla. Sonra pembe ön yüzü yere gelecek şekilde öne yuvarla. Küp nasıl görünür?",
+        "solution": "İlk yuvarlanmada mavi aşağı, yeşil yukarı, sarı sağa geçer. İkinci yuvarlanmada pembe aşağı, mor yukarı, yeşil öne gelir. Sarı sağda kalır.",
+        "feedback0": "İlk yuvarlanmada sağ yüz artık mavi değil sarı olur. İkinci hareket sağ yüzü değiştirmez.",
+        "feedback1": "Bu görüntü yalnız ilk yuvarlanmadan sonra oluşur.",
+        "feedback2": "Bu sonuç iki hareketi ters sırada yapınca oluşur.",
+        "feedback3": "İlk yuvarlanmada mavi aşağı, yeşil yukarı, sarı sağa geçer. İkinci yuvarlanmada pembe aşağı, mor yukarı, yeşil öne gelir. Sarı sağda kalır."
+      },
+      "audio": {
+        "prompt": "/daily/v3-r1/media/429c66de1c91b2ea0f903f2c402f41094cc2a20f48c9bc9c195adecfa0d1d3d5.mp3",
+        "solution": "/daily/v3-r1/media/b9bb1ecf12ff722e00ce2a0ebbee12c8d82e03e3e30029932de9394ce9cd0258.mp3",
+        "feedback0": "/daily/v3-r1/media/821ae4c69e5d30d3ce130e7e4566f04d55b286a08dbdc3a285bd319302556931.mp3",
+        "feedback1": "/daily/v3-r1/media/27e686d8abc69ec188a46f5bbd3295a0e02d16a1fec555f5966e444bf4233b14.mp3",
+        "feedback2": "/daily/v3-r1/media/4d27a4789498ccbc15229ab91ac0f8824986d85a3f772afcca470b6657a68199.mp3",
+        "feedback3": "/daily/v3-r1/media/b9bb1ecf12ff722e00ce2a0ebbee12c8d82e03e3e30029932de9394ce9cd0258.mp3"
+      }
+    }
+  ]
+}
